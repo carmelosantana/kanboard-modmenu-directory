@@ -620,5 +620,22 @@
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.5.0", "reason": "reserved concurrency for scene chat; Diorama works fully without it" }
     ]
+  },
+  {
+    "name": "Retro",
+    "title": "Retro preset",
+    "category": "Appearance",
+    "author": "Carmelo Santana",
+    "description": "Adds the Retro preset to Harbor: light and dark palettes, self-hosted pixel fonts, and retro pane and dialog styling.",
+    "version": "1.0.0",
+    "added": "2026-11-28",
+    "last_updated": "2026-11-28",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-retro",
+    "download": "https://github.com/carmelosantana/kanboard-retro/releases/download/v1.0.0/Retro-1.0.0.zip",
+    "sha256": "79b47c30d930e8f3101b316891c0e85c51a1ee81ab607b6706c876cb3f714dc6",
+    "requires": [
+      { "plugin": "Harbor", "min_version": "2.2.0", "reason": "Provides the preset registration hook" }
+    ]
   }
 ]
