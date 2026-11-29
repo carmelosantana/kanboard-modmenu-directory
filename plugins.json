@@ -444,13 +444,13 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "A game launcher for your team with four original browser games, best-per-player leaderboards, saves and challenge links. Games run sandboxed, and other plugins can add their own.",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "added": "2026-11-20",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-11-29",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-lan-party",
-    "download": "https://github.com/carmelosantana/kanboard-lan-party/releases/download/v0.2.0/LanParty-0.2.0.zip",
-    "sha256": "9f6db403bf9d209724d4370b5cc598e217a4e314b80e78fa2d2d1e6d7393b201",
+    "download": "https://github.com/carmelosantana/kanboard-lan-party/releases/download/v0.3.0/LanParty-0.3.0.zip",
+    "sha256": "281bddaab63c514a49ae9a8b5c393efcd883f334453d8416687dde70c52ee224",
     "screenshots": ["assets/lan-party/1.webp", "assets/lan-party/2.webp", "assets/lan-party/3.webp", "assets/lan-party/4.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "keeps agent users off the leaderboards" }
