@@ -135,16 +135,16 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Generate subtasks from a task description using AI. The provider backend (Anthropic, OpenAI, Grok, Gemini, Mistral, Ollama) is supplied by the AiConnector plugin, with a point-of-use provider picker.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "added": "2026-07-03",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-subtask-generator",
-    "download": "https://github.com/carmelosantana/kanboard-subtask-generator/releases/download/v1.2.0/SubtaskGenerator-1.2.0.zip",
-    "sha256": "719332c9393087321dd5a7416b716a2d33ea71bc36e5862c611cb2abcbde167b",
+    "download": "https://github.com/carmelosantana/kanboard-subtask-generator/releases/download/v1.3.0/SubtaskGenerator-1.3.0.zip",
+    "sha256": "ea992dd2e261669e1124e6f0fc7c53be26542548b1287bb64b12f2f841dae10a",
     "screenshots": ["assets/subtask-generator/1.webp", "assets/subtask-generator/2.webp"],
     "requires": [
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "provides the AI provider backend" }
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "provides the AI provider backend" }
     ]
   },
   {
@@ -203,16 +203,16 @@
     "category": "Reporting",
     "author": "Carmelo Santana",
     "description": "A private, per-user reflection companion: mine your own Kanboard activity, record who you want to be, and reflect on whether the two align — with an LLM (via AiConnector) as a collaborator, never an authority. Works fully manually without AI.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "added": "2026-07-11",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-kensho",
-    "download": "https://github.com/carmelosantana/kanboard-kensho/releases/download/v1.1.0/Kensho-1.1.0.zip",
-    "sha256": "f3e1c61bd87db305c13ec7e0fecfdc0ef837cbd1441cceb76867f6ea18760005",
+    "download": "https://github.com/carmelosantana/kanboard-kensho/releases/download/v1.2.0/Kensho-1.2.0.zip",
+    "sha256": "e84267d1f5f6b5f8947ccc147a6f060edfba44d448b9f65dd9683bec4a937467",
     "screenshots": ["assets/kensho/1.webp"],
     "recommends": [
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "AI-assisted area proposal, goal clarification, and reflective narrative (Kensho works fully manually without it)" },
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "AI-assisted area proposal, goal clarification, and reflective narrative (Kensho works fully manually without it)" },
       { "plugin": "ShadcnTheme", "min_version": "1.1.0", "reason": "themed styling via the kbx-* primitives" }
     ]
   },
@@ -240,16 +240,16 @@
     "category": "Time tracking",
     "author": "Carmelo Santana",
     "description": "Consultant hours reporting plus progress: subtask and time meters on board cards, project and milestone progress, and XP with levels. Pick a project and date range, choose breakdowns, optionally add an AI summary, copy as Markdown or export CSV.",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "added": "2026-08-22",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-time-report",
-    "download": "https://github.com/carmelosantana/kanboard-time-report/releases/download/v1.8.0/TimeReport-1.8.0.zip",
-    "sha256": "9b9878a4c0a2dd1575c635dfbb475b9254b3b33353993d8faeff3e65d1c80741",
+    "download": "https://github.com/carmelosantana/kanboard-time-report/releases/download/v1.9.0/TimeReport-1.9.0.zip",
+    "sha256": "3510d4fd1660e63540afd83c080ec5b4e61b7e785cfe356a9a5f91cc014bdd8d",
     "screenshots": ["assets/time-report/1.webp", "assets/time-report/2.webp"],
     "recommends": [
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "adds an AI narrative summary of the completed work (the report works fully without it)" },
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "adds an AI narrative summary of the completed work (the report works fully without it)" },
       { "plugin": "Agents", "min_version": "0.3.0", "reason": "adds party XP totals: an owner's level includes their agents' work (progress works fully without it)" }
     ]
   },
@@ -259,19 +259,19 @@
     "category": "Time tracking",
     "author": "Carmelo Santana",
     "description": "Generate polished PDF invoices from your TimeReport hours: pick a project and date range, roll up line items by task, day or week, set rate and tax, and track invoices through draft, issued and paid with stable per-year numbering. Per-project rates, client details and payment terms, an invoice page with inline PDF, and live totals as you draft.",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "added": "2026-08-23",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-time-invoice",
-    "download": "https://github.com/carmelosantana/kanboard-time-invoice/releases/download/v1.3.0/TimeInvoice-1.3.0.zip",
-    "sha256": "48b0ddebbb2b4eb47bea50d4afe858cc715a50d91548111dcaf1443bd8b77ded",
+    "download": "https://github.com/carmelosantana/kanboard-time-invoice/releases/download/v1.4.0/TimeInvoice-1.4.0.zip",
+    "sha256": "9237175bed361ccc7f1cb2f68eb71b38f5c7044d802b36e2a7b48b1d9b06d644",
     "screenshots": ["assets/time-invoice/1.webp"],
     "requires": [
       { "plugin": "TimeReport", "min_version": "1.4.0", "reason": "supplies the deduped, correctly-attributed hours aggregate (report()) and breakdown[].task_ids used for invoice line items and AI cover-note context" }
     ],
     "recommends": [
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "optional AI cover-note generation via ProviderRegistry (structured output, model routing), ModelCatalog (context-window sizing) and AiQuota (the shared AI limits); the feature is hidden when absent or older" }
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "optional AI cover-note generation via ProviderRegistry (structured output, model routing), ModelCatalog (context-window sizing) and AiQuota (the shared AI limits); the feature is hidden when absent or older" }
     ]
   },
   {
@@ -406,16 +406,16 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "A chat room for every project, with an optional project bot that answers from the project's tasks, comments and knowledge base, citing its sources, and an ask-the-bot drawer on each task. People chat works on its own; the bot needs AiConnector.",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "added": "2026-11-20",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-agent-chat",
-    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.2.0/AgentChat-0.2.0.zip",
-    "sha256": "2f16fa1af14785ad646e2d3cbf0d13587ef0fe2fd1beaf06f362b00d56110691",
+    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.3.0/AgentChat-0.3.0.zip",
+    "sha256": "9332ec130d1fdafb660e2d90b5bd5f847c271d6d98f414ec7c06ece00183e16e",
     "screenshots": ["assets/agent-chat/1.webp"],
     "recommends": [
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "Project bot answers" },
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "Project bot answers" },
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "Agent badges" }
     ]
   },
@@ -592,16 +592,16 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Per-project artifacts for Kanboard: any AI agent publishes sandboxed HTML and Markdown pages on the suite's design tokens.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "added": "2026-11-25",
     "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-broadside",
-    "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.2.0/Broadside-1.2.0.zip",
-    "sha256": "a953f0fb667b07db0e41f0843a5e8f274cf4b75ccb49996c0d6b0c89e190d491",
+    "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.3.0/Broadside-1.3.0.zip",
+    "sha256": "27684b39555291440a21fa4f3cf0ff0e013864132524389d54d9118edba45b30",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for artifact pages" },
-      { "plugin": "AiConnector", "min_version": "1.4.0", "reason": "rewrites non-conforming imports onto the contract" }
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract" }
     ]
   },
   {
@@ -697,6 +697,24 @@
     "recommends": [
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "agent identities never approve" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" }
+    ]
+  },
+  {
+    "name": "Purser",
+    "title": "Purser",
+    "category": "AI",
+    "author": "Carmelo Santana",
+    "description": "An admin ledger of the AI calls Kanboard makes: tokens, versioned rates, cost and soft monthly budgets.",
+    "version": "1.0.0",
+    "added": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-purser",
+    "download": "https://github.com/carmelosantana/kanboard-purser/releases/download/v1.0.0/Purser-1.0.0.zip",
+    "sha256": "b75eafaa12a99d17f6555ed383c3724921efb63fe53087c00944e53ac3bec453",
+    "recommends": [
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "records Kanboard's own AI calls" },
+      { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for the Purser pages" }
     ]
   }
 ]
