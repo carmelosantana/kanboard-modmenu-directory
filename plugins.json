@@ -683,13 +683,13 @@
     "category": "Integrations",
     "author": "Carmelo Santana",
     "description": "Deploy to Dokploy from Kanboard: map Dokploy services to projects, request deploys, redeploys and environment changes from tasks, and require human approval for protected targets.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "added": "2026-11-30",
     "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-deploy",
-    "download": "https://github.com/carmelosantana/kanboard-deploy/releases/download/v1.0.0/Deploy-1.0.0.zip",
-    "sha256": "e13c1c3bb795dc858c85bf0e32f6b40197152a5e27b7e3534e9554dbfaa16332",
+    "download": "https://github.com/carmelosantana/kanboard-deploy/releases/download/v1.0.1/Deploy-1.0.1.zip",
+    "sha256": "26a9335003c3df24afdbbbd9eed30e707de4b371930e392eab33413a0ac62cae",
     "requires": [
       { "plugin": "Vault", "min_version": "1.1.0", "reason": "holds the Dokploy API key" },
       { "plugin": "Foreman", "min_version": "1.0.0", "reason": "follows running deploys" }
