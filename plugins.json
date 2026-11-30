@@ -19,13 +19,13 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback).",
-    "version": "1.6.0",
+    "version": "1.8.0",
     "added": "2026-07-03",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-11-30",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.6.0/ModMenu-1.6.0.zip",
-    "sha256": "cfeb485d392542d05b02c06ef2d58b937d0d8fcf4ef97db0ced44ffbc90f50b6",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.8.0/ModMenu-1.8.0.zip",
+    "sha256": "226d8bced63cc9d96841e28da7bc025e9410103778269de3885be1c35af77c33",
     "screenshots": ["assets/mod-menu/1.webp", "assets/mod-menu/2.webp"]
   },
   {
