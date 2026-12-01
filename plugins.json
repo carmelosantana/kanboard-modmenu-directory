@@ -120,13 +120,13 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Universal multi-provider AI backend (built on php-agents): configure named provider profiles (Anthropic, OpenAI, Grok, Gemini, Mistral, Ollama), pick a default, and switch on the fly. Exposes a shared PHP API other plugins consume, including model context-window discovery and token estimation (ModelCatalog), and shared AI limits (a per-person hourly quota and a longest-request cap) every consuming plugin checks before each request, and model routing: a profile per plugin, feature and project, with one shared picker, and a streaming API (AiStream) with guarded, quota-checked attempts for text and structured output.",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "added": "2026-07-10",
     "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-ai-connector",
-    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.9.0/AiConnector-1.9.0.zip",
-    "sha256": "d2f7ea4268ee18511d00a7f2de087d5a883329fbaf6ec4ba85456c253dbc06eb",
+    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.10.0/AiConnector-1.10.0.zip",
+    "sha256": "6569bdd1dc8a01f1d9c0808dd90a37e7500006c44a2637055ba927bc0b06a133",
     "screenshots": ["assets/ai-connector/1.webp", "assets/ai-connector/2.webp", "assets/ai-connector/3.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the AI settings page with the settings kit" }
