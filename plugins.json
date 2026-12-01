@@ -766,5 +766,22 @@
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
       { "plugin": "AgentChat", "min_version": "0.5.0", "reason": "Chat and lease tools" }
     ]
+  },
+  {
+    "title": "Checksum",
+    "name": "Checksum",
+    "category": "Administration",
+    "author": "Carmelo Santana",
+    "description": "Hash, verify checksums, encode and decode in the browser: MD5, SHA-1, SHA-256/384/512 and CRC32 for text, local files and task attachments, plus base64, hex and URL encoding. Nothing is uploaded or stored.",
+    "version": "1.0.0",
+    "added": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-checksum",
+    "download": "https://github.com/carmelosantana/kanboard-checksum/releases/download/v1.0.0/Checksum-1.0.0.zip",
+    "sha256": "aaede614d031272d6fe59424c46dc7e4ddee3c664229eb9f8b94d1693a3e1523",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.5.0", "reason": "kit components, action registry and phone Apps entry" }
+    ]
   }
 ]
