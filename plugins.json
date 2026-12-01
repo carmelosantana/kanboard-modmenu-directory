@@ -674,15 +674,15 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "A 30-day street trading game with a retro Desk: the server runs every move, with shared top-10 lists per season and a separate Bots list.",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "added": "2026-11-29",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-street-deal",
-    "download": "https://github.com/carmelosantana/kanboard-street-deal/releases/download/v1.0.2/StreetDeal-1.0.2.zip",
-    "sha256": "ca786a3d137483e0a0e24f6d1f320d31d240db0da3f4ee4bc742e02eea66b5c9",
+    "download": "https://github.com/carmelosantana/kanboard-street-deal/releases/download/v1.1.0/StreetDeal-1.1.0.zip",
+    "sha256": "c7618d899d8d5d151ddc659c18ddf52136a9221ad494e463cf1488658aa27bcc",
     "recommends": [
-      { "plugin": "LanParty", "min_version": "0.2.0", "reason": "lists Street Deal in the launcher" },
+      { "plugin": "LanParty", "min_version": "0.4.0", "reason": "shares scores on LAN Party lists" },
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "routes agent players to the Bots list" }
     ]
   },
