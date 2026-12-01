@@ -783,5 +783,22 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "kit components, action registry and phone Apps entry" }
     ]
+  },
+  {
+    "title": "Reckoner",
+    "name": "Reckoner",
+    "category": "Planning",
+    "author": "Carmelo Santana",
+    "description": "A calculator and calculation sheets for tasks and projects.",
+    "version": "1.0.0",
+    "added": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-reckoner",
+    "download": "https://github.com/carmelosantana/kanboard-reckoner/releases/download/v1.0.0/Reckoner-1.0.0.zip",
+    "sha256": "0b6da83f3c0e0b0d37344bd3591d0b92bfbdb6440e7c9fe5634c4c518ef91532",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.5.0", "reason": "floating stage, panes, action registry and phone Apps entry" }
+    ]
   }
 ]
