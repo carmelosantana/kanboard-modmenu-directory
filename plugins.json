@@ -725,5 +725,19 @@
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "records Kanboard's own AI calls" },
       { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for the Purser pages" }
     ]
+  },
+  {
+    "title": "Plumb",
+    "name": "Plumb",
+    "category": "Administration",
+    "author": "Carmelo Santana",
+    "description": "Shared audit contract for suite plugins: one event envelope, secret scrubbing and stream discovery, so plugins can write security audit trails a master log can read.",
+    "version": "1.0.0",
+    "added": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-plumb",
+    "download": "https://github.com/carmelosantana/kanboard-plumb/releases/download/v1.0.0/Plumb-1.0.0.zip",
+    "sha256": "7541785379ff28fe3e01c5cc8cd2247dadadb4b299a1069c6bfcaa5efa14c18e"
   }
 ]
