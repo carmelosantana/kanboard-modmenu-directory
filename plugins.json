@@ -71,13 +71,13 @@
     "category": "Appearance",
     "author": "Carmelo Santana",
     "description": "The suite's flagship theme and UI kit, succeeding Shadcn Theme: Newburgh and Shadcn presets in light and dark, no flash on load, a floating sign-in page and a subtask status menu.",
-    "version": "2.5.0",
+    "version": "2.6.0",
     "added": "2026-11-24",
     "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-harbor",
-    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.5.0/Harbor-2.5.0.zip",
-    "sha256": "5f31b6c4e86bc1cea61aa29173f01c400ceebe37cae1c9fcc06368e5d40ea90b",
+    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.6.0/Harbor-2.6.0.zip",
+    "sha256": "338dc7ee1a272fda171f3962bc34604f2f1c8b2c8ea841a9bcc81d3e51de7ec2",
     "recommends": [
       { "plugin": "Steward", "min_version": "1.2.0", "reason": "layout wrappers stack (Harbor D7)" }
     ],
@@ -120,13 +120,13 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Universal multi-provider AI backend (built on php-agents): configure named provider profiles (Anthropic, OpenAI, Grok, Gemini, Mistral, Ollama), pick a default, and switch on the fly. Exposes a shared PHP API other plugins consume, including model context-window discovery and token estimation (ModelCatalog), and shared AI limits (a per-person hourly quota and a longest-request cap) every consuming plugin checks before each request, and model routing: a profile per plugin, feature and project, with one shared picker, and a streaming API (AiStream) with guarded, quota-checked attempts for text and structured output.",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "added": "2026-07-10",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-ai-connector",
-    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.8.0/AiConnector-1.8.0.zip",
-    "sha256": "168a0f2daa1336cf2b1d6f9eccb363de859c7e3d0a3d0026fe2177b8c01af501",
+    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.9.0/AiConnector-1.9.0.zip",
+    "sha256": "d2f7ea4268ee18511d00a7f2de087d5a883329fbaf6ec4ba85456c253dbc06eb",
     "screenshots": ["assets/ai-connector/1.webp", "assets/ai-connector/2.webp", "assets/ai-connector/3.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the AI settings page with the settings kit" }
@@ -324,15 +324,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "See which project members are online, away or offline — with agent users badged as bots. Privacy-first: opt-out per user, admin off switch, no activity history.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "added": "2026-10-08",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-presence",
-    "download": "https://github.com/carmelosantana/kanboard-presence/releases/download/v1.1.0/Presence-1.1.0.zip",
-    "sha256": "d0a8c939808b082ff3f5f648dc50568f3c2decbde7abb57b4a6c5726ec3e34af",
+    "download": "https://github.com/carmelosantana/kanboard-presence/releases/download/v1.2.0/Presence-1.2.0.zip",
+    "sha256": "041543dd49afe854fd8ceb6411e6df3dce63615d8db9ca515b2bb910baa67b4e",
     "screenshots": ["assets/presence/1.webp"],
-    "recommends": [ { "plugin": "Agents", "min_version": "0.3.2", "reason": "badges agent users as bots and lights them on their JSON-RPC calls" } ]
+    "recommends": [
+      { "plugin": "Agents", "min_version": "0.3.2", "reason": "badges agent users as bots and lights them on their JSON-RPC calls" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme colours for avatar status dots and bot badges" }
+    ]
   },
   {
     "title": "Chicane",
@@ -340,19 +343,20 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "Watch a project as a race track: each task is a corner, a task with subtasks is a chicane, and the cars are the people working on them. Finished road is paved; stalled work leaves hazards. Private by default, with optional share links.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "added": "2026-10-23",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-chicane",
-    "download": "https://github.com/carmelosantana/kanboard-chicane/releases/download/v1.1.0/Chicane-1.1.0.zip",
-    "sha256": "38ba84650f4843c7f44b5b9067cf8d567cfb74cf520f91e3c5968516b854c8a2",
+    "download": "https://github.com/carmelosantana/kanboard-chicane/releases/download/v1.2.0/Chicane-1.2.0.zip",
+    "sha256": "a0e377c146a58986b554d0678aeed2cc797c7deec146bc29ae09d4b0e54181b7",
     "screenshots": ["assets/chicane/1.webp", "assets/chicane/2.webp"],
     "recommends": [
-      {"plugin": "Presence", "min_version": "1.0.0", "reason": "shows which project members are online beside the track"},
-      {"plugin": "Agents", "min_version": "0.4.1", "reason": "badges agent-driven cars as bots"},
-      {"plugin": "TimeReport", "min_version": "1.5.0", "reason": "adds a level and XP plate to each car from time tracked in the window"},
-      {"plugin": "DependencyPlugin", "min_version": "1.0.0", "reason": "a UI for managing core \"is blocked by\" links; the track reads those links and puts a barrier on blocked work either way"}
+      { "plugin": "Presence", "min_version": "1.0.0", "reason": "shows which project members are online beside the track" },
+      { "plugin": "Agents", "min_version": "0.4.1", "reason": "badges agent-driven cars as bots" },
+      { "plugin": "TimeReport", "min_version": "1.5.0", "reason": "adds a level and XP plate to each car from time tracked in the window" },
+      { "plugin": "DependencyPlugin", "min_version": "1.0.0", "reason": "a UI for managing core \"is blocked by\" links; the track reads those links and puts a barrier on blocked work either way" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "provides design tokens for the race page and HUD" }
     ]
   },
   {
@@ -414,13 +418,13 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "A chat room for every project, with an optional project bot that answers from the project's tasks, comments and knowledge base, citing its sources, and an ask-the-bot drawer on each task. People chat works on its own; the bot needs AiConnector.",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "added": "2026-11-20",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-agent-chat",
-    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.4.0/AgentChat-0.4.0.zip",
-    "sha256": "c88874036ae7e5872fbda9b385febb10e3c876e023eebc0710ab711872f49916",
+    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.5.0/AgentChat-0.5.0.zip",
+    "sha256": "7267cad609e1ff98e6439094b492d3c752a9f1c4b3b8c59d9f24d9ff14c332d1",
     "screenshots": ["assets/agent-chat/1.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "Project bot answers, and attributes its AI spend for Purser" },
@@ -434,15 +438,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Admin tools for Kanboard: view Kanboard as another user with an audit log, site branding, safer Markdown with task lists, highlighting and Mermaid, project home and public pages, a test email button and an announcement banner. Each feature has its own switch.",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "added": "2026-11-20",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-steward",
-    "download": "https://github.com/carmelosantana/kanboard-steward/releases/download/v1.3.0/Steward-1.3.0.zip",
-    "sha256": "f4a5b31abfa623309e6005ac273cd6c62524917728ff0ea5fefd72c0632b1fac",
+    "download": "https://github.com/carmelosantana/kanboard-steward/releases/download/v1.4.0/Steward-1.4.0.zip",
+    "sha256": "9b1997294f2c54455d123a26df9a531aa1c4f72e2375070f4f1c370e9842fd8a",
     "screenshots": ["assets/steward/1.webp", "assets/steward/2.webp"],
     "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "admin settings layout and theme tokens" },
       { "plugin": "Resend", "min_version": "1.0.0", "reason": "a working email transport for the test-email button" }
     ]
   },
@@ -506,13 +511,16 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "A per-user weather widget on the Kanboard dashboard: current conditions and a three-day forecast from Open-Meteo, with a place search and metric or US units in your profile.",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "added": "2026-11-23",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-windowsill",
-    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.2.0/Windowsill-0.2.0.zip",
-    "sha256": "bf77a024974819cfa01a5775fa001921316348077ee149ba76b7489de981cd70"
+    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.3.0/Windowsill-0.3.0.zip",
+    "sha256": "ff32babecec412c4151bd3e9ecc1249951396c04fb38ef63b9afc0f9558d4288",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the dashboard weather widget" }
+    ]
   },
   {
     "title": "Gumshoe",
@@ -571,18 +579,15 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Command palette for Kanboard: press Ctrl/⌘+K to find and run any action, with commands and search added by plugins.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "added": "2026-11-24",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-switchboard",
-    "download": "https://github.com/carmelosantana/kanboard-switchboard/releases/download/v1.1.0/Switchboard-1.1.0.zip",
-    "sha256": "dc0503f3584fc39258bb093a0ce76e8a5390857c4ac2f833f7c4350ec96207f4",
+    "download": "https://github.com/carmelosantana/kanboard-switchboard/releases/download/v1.2.0/Switchboard-1.2.0.zip",
+    "sha256": "04486dde28a91e5228508d347ff208781109ac71f6c020590afbbb7b90d21e7a",
     "recommends": [
-      {
-        "plugin": "Harbor",
-        "reason": "uses Harbor's tokens and dialog styling when installed"
-      }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "uses Harbor's tokens and dialog styling when installed" }
     ]
   },
   {
