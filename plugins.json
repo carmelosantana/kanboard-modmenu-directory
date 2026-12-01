@@ -457,13 +457,13 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Encrypted password store for Kanboard: per-user keys behind a separate vault passphrase, shared groups, agent access, one-time share links and KeePassXC import/export.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "added": "2026-11-20",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-vault",
-    "download": "https://github.com/carmelosantana/kanboard-vault/releases/download/v1.2.0/Vault-1.2.0.zip",
-    "sha256": "6e0722edc5e01c5d27abcaa119bb37093ef4d7d505e150aacc9d5c5a95665110",
+    "download": "https://github.com/carmelosantana/kanboard-vault/releases/download/v1.3.0/Vault-1.3.0.zip",
+    "sha256": "51a8c890f1604c98109b0bc49ecac800719dd13f34436a554e5df6340ca7e410",
     "recommends": [
       { "plugin": "Agents", "min_version": "0.3.2", "reason": "creates the agent users that Vault lets read granted entries through the API" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "the shared admin settings layout; Vault's settings work with core styles without it" }
