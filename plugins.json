@@ -489,13 +489,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Track domain registrations through public RDAP: a watchlist with registrar and expiry, one renewal task per domain per expiry cycle, DNS records, change history and IP/ASN lookups.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-11-23",
     "last_updated": "2026-12-01",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-deed",
-    "download": "https://github.com/carmelosantana/kanboard-deed/releases/download/v1.1.1/Deed-1.1.1.zip",
-    "sha256": "f61fb1240cd2a3c200882a8bf87d814e2e20e9d82351962aee9694bb8345e835"
+    "download": "https://github.com/carmelosantana/kanboard-deed/releases/download/v1.2.0/Deed-1.2.0.zip",
+    "sha256": "0165c4447eaa879480f0bf6bde61250554e19e66b7a1b4f7a4369f3c6bf382d6",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Deed settings page." }
+    ]
   },
   {
     "title": "Windowsill",
