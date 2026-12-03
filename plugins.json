@@ -71,13 +71,13 @@
     "category": "Appearance",
     "author": "Carmelo Santana",
     "description": "The suite's flagship theme and UI kit, succeeding Shadcn Theme: Newburgh and Shadcn presets in light and dark, no flash on load, a floating sign-in page and a subtask status menu.",
-    "version": "2.6.0",
+    "version": "2.7.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-harbor",
-    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.6.0/Harbor-2.6.0.zip",
-    "sha256": "338dc7ee1a272fda171f3962bc34604f2f1c8b2c8ea841a9bcc81d3e51de7ec2",
+    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.7.0/Harbor-2.7.0.zip",
+    "sha256": "92e1e3efafc8b1bbd35b31ebfe41d6257b0c4cc0463efd72c64c914a46136383",
     "recommends": [
       { "plugin": "Steward", "min_version": "1.2.0", "reason": "layout wrappers stack (Harbor D7)" }
     ],
@@ -596,15 +596,15 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Command palette for Kanboard: press Ctrl/⌘+K to find and run any action, with commands and search added by plugins.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-switchboard",
-    "download": "https://github.com/carmelosantana/kanboard-switchboard/releases/download/v1.2.0/Switchboard-1.2.0.zip",
-    "sha256": "04486dde28a91e5228508d347ff208781109ac71f6c020590afbbb7b90d21e7a",
+    "download": "https://github.com/carmelosantana/kanboard-switchboard/releases/download/v1.3.0/Switchboard-1.3.0.zip",
+    "sha256": "ac1d5a4fca26fe5c62a51c2918665bdef9451050f08768289a85be0b99344479",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "uses Harbor's tokens and dialog styling when installed" }
+      { "plugin": "Harbor", "min_version": "2.7.0", "reason": "uses Harbor's tokens and dialog styling when installed" }
     ]
   },
   {
