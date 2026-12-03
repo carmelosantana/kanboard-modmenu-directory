@@ -532,13 +532,13 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "A per-user weather widget on the Kanboard dashboard: current conditions and a three-day forecast from Open-Meteo, with a place search and metric or US units in your profile.",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "added": "2026-11-23",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-windowsill",
-    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.3.0/Windowsill-0.3.0.zip",
-    "sha256": "ff32babecec412c4151bd3e9ecc1249951396c04fb38ef63b9afc0f9558d4288",
+    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.3.1/Windowsill-0.3.1.zip",
+    "sha256": "f1b5acd25b85ac88cf9f81a84b69e7f39a0277c40a563dc3231938845ecf9213",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the dashboard weather widget" }
     ]
