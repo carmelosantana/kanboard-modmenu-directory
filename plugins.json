@@ -20,13 +20,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback).",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-03",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.9.0/ModMenu-1.9.0.zip",
-    "sha256": "3fc2d9d90627c6c6bb7dfe5433add2f3e508af3ba41f992675887dbb0f03554d",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.10.0/ModMenu-1.10.0.zip",
+    "sha256": "3ac9c768a5f0eca9328e16af6eb499500c120030b1f3c37fe8306c57fd9ae252",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" }
+    ],
     "screenshots": ["assets/mod-menu/1.webp", "assets/mod-menu/2.webp"]
   },
   {
