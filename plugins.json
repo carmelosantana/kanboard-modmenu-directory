@@ -849,13 +849,13 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Encrypted backup and restore of the Kanboard database and attachments, and moves between SQLite, MySQL/MariaDB and Postgres.",
-    "version": "0.3.2",
+    "version": "0.3.3",
     "added": "2026-12-09",
     "last_updated": "2026-12-10",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-lifeboat",
-    "download": "https://github.com/carmelosantana/kanboard-lifeboat/releases/download/v0.3.2/Lifeboat-0.3.2.zip",
-    "sha256": "1588cd40ea9ed77a2c82ae87f9e4858e652b2dc2eef3c1e7f85d844ba504cfe3",
+    "download": "https://github.com/carmelosantana/kanboard-lifeboat/releases/download/v0.3.3/Lifeboat-0.3.3.zip",
+    "sha256": "6b93eac5a0c5e60f5b5f32f8ee6bbc8878cfb6df880fda37ef9853f8c1cacc35",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Lifeboat admin tools with the settings kit and theme tokens." }
     ]
