@@ -859,5 +859,19 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Lifeboat admin tools with the settings kit and theme tokens." }
     ]
+  },
+  {
+    "title": "SqliteIndexes",
+    "name": "SqliteIndexes",
+    "category": "Administration",
+    "author": "Carmelo Santana",
+    "description": "Restores the task and comment indexes that Kanboard's SQLite migrations lose. Does nothing on MySQL or Postgres.",
+    "version": "0.1.0",
+    "compatible_version": ">=1.2.17",
+    "homepage": "https://github.com/carmelosantana/kanboard-sqlite-indexes",
+    "added": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "download": "https://github.com/carmelosantana/kanboard-sqlite-indexes/releases/download/v0.1.0/SqliteIndexes-0.1.0.zip",
+    "sha256": "866b138b8b5f33253f23f6e29ec67ecde9cdbd60be775d726648a1cf50a63244"
   }
 ]
