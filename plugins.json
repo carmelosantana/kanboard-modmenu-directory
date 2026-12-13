@@ -118,6 +118,9 @@
     "homepage": "https://github.com/carmelosantana/kanboard-bulk-project-delete",
     "download": "https://github.com/carmelosantana/kanboard-bulk-project-delete/releases/download/v1.2.1/BulkProjectDelete-1.2.1.zip",
     "sha256": "88ff06af414b1032d33aea10b55b9d4a456eee12a08017bd190c388293383f65",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies theme tokens and typed confirmation styles to the bulk delete interface." }
+    ],
     "screenshots": ["assets/bulk-project-delete/1.webp", "assets/bulk-project-delete/2.webp"]
   },
   {
@@ -133,6 +136,9 @@
     "homepage": "https://github.com/carmelosantana/kanboard-feature-sync",
     "download": "https://github.com/carmelosantana/kanboard-feature-sync/releases/download/v1.1.1/FeatureSync-1.1.1.zip",
     "sha256": "a302d4143e3a1fe8cb3b3bcfcab4fe38c2ac6917aae48c78e6fa2ed0da513be9",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the Feature Sync wizard." }
+    ],
     "screenshots": ["assets/feature-sync/1.webp", "assets/feature-sync/2.webp"]
   },
   {
@@ -187,6 +193,9 @@
     "homepage": "https://github.com/carmelosantana/kanboard-calendar",
     "download": "https://github.com/carmelosantana/kanboard-calendar/releases/download/v1.4.0/CalendarPlugin-1.4.0.zip",
     "sha256": "4974e77a5895d63cd215a1d97441059e65366cc58d1aca06e91832d5074a4fec",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the calendar with suite design tokens" }
+    ],
     "screenshots": ["assets/calendar-plugin/1.webp", "assets/calendar-plugin/2.webp"]
   },
   {
@@ -203,7 +212,10 @@
     "download": "https://github.com/carmelosantana/kanboard-dependency/releases/download/v1.1.1/DependencyPlugin-1.1.1.zip",
     "sha256": "86073bf36aad8e81a8fae44fe59df2a4d03d8b0944d1c7653d0e37c1bfa6e8ae",
     "screenshots": ["assets/dependency-plugin/1.webp", "assets/dependency-plugin/2.webp"],
-    "recommends": [ { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "adds blocked/blocker badges on calendar events" } ]
+    "recommends": [
+      { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "adds blocked/blocker badges on calendar events" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme tokens for dependency badges and status pills" }
+    ]
   },
   {
     "title": "Scheduler",
@@ -221,7 +233,8 @@
     "screenshots": ["assets/scheduler-plugin/1.webp", "assets/scheduler-plugin/2.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "shows the auto-moved badge on calendar events" },
-      { "plugin": "DependencyPlugin", "reason": "lets the scheduler skip blocked tasks" }
+      { "plugin": "DependencyPlugin", "reason": "lets the scheduler skip blocked tasks" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" }
     ]
   },
   {
@@ -258,7 +271,8 @@
     "sha256": "635b6758feec1cc1e081d02c0da439418237de9498524167b6c6a8b21b8048d3",
     "screenshots": ["assets/time-block/1.webp", "assets/time-block/2.webp"],
     "recommends": [
-      { "plugin": "CalendarPlugin", "min_version": "1.2.0", "reason": "renders time blocks on the calendar week/day views" }
+      { "plugin": "CalendarPlugin", "min_version": "1.2.0", "reason": "renders time blocks on the calendar week/day views" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "provides theme tokens for the task panel and board badge" }
     ]
   },
   {
@@ -339,7 +353,6 @@
       "https://raw.githubusercontent.com/carmelosantana/kanboard-battle-lobby/v1.1.0/docs/themed-screenshots/screenshots/login.webp",
       "https://raw.githubusercontent.com/carmelosantana/kanboard-battle-lobby/v1.1.0/docs/themed-screenshots/screenshots/e2e-victory.webp"
     ],
-    "recommends": [ { "plugin": "TimeReport", "min_version": "1.5.0", "reason": "adds subtask progress and XP; Battle Lobby will theme them in a later release (the theme works fully without it)" } ],
     "conflicts": ["ShadcnTheme", "Harbor"]
   },
   {
@@ -396,6 +409,9 @@
     "homepage": "https://github.com/carmelosantana/kanboard-bigboard",
     "download": "https://github.com/carmelosantana/kanboard-bigboard/releases/download/v2.2.0/Bigboard-2.2.0.zip",
     "sha256": "183f989522227d3565ffeaacc0e61cec860adc0d08760b7171e0d315dc222e76",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Shared theme tokens and board styles." }
+    ],
     "screenshots": ["assets/bigboard/1.webp", "assets/bigboard/2.webp"]
   },
   {
@@ -567,14 +583,8 @@
       }
     ],
     "recommends": [
-      {
-        "plugin": "Foreman",
-        "reason": "Runs Gumshoe scans on a schedule."
-      },
-      {
-        "plugin": "Harbor",
-        "reason": "Suite design system the Gumshoe pages are styled with; core styles are used without it."
-      }
+      { "plugin": "Foreman", "reason": "Runs Gumshoe scans on a schedule." },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Suite design system the Gumshoe pages are styled with; core styles are used without it." }
     ]
   },
   {
@@ -591,10 +601,7 @@
     "download": "https://github.com/carmelosantana/kanboard-foreman/releases/download/v1.1.1/Foreman-1.1.1.zip",
     "sha256": "867a7f9e1bef6b93adeb2430b4cc176c663a80c992f2726ef7869627c40372b1",
     "recommends": [
-      {
-        "plugin": "Harbor",
-        "reason": "Provides shared styles for the Jobs page."
-      }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Provides shared styles for the Jobs page." }
     ]
   },
   {
@@ -626,7 +633,10 @@
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-hotdog-press",
     "download": "https://github.com/carmelosantana/kanboard-hotdog-press/releases/download/v0.3.0/HotDogPress-0.3.0.zip",
-    "sha256": "164fce441949ef0d2a47995cb4350665c0525c1312e21741b8f031f22afbd2a3"
+    "sha256": "164fce441949ef0d2a47995cb4350665c0525c1312e21741b8f031f22afbd2a3",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the zine editor and lists." }
+    ]
   },
   {
     "title": "Broadside",
@@ -642,8 +652,8 @@
     "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.3.1/Broadside-1.3.1.zip",
     "sha256": "a6f7428d9cc939c3f41da3229048700cebe431eea348f27cc22aa10c5f917322",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for artifact pages" },
-      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme for artifact pages" },
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract, and attributes its AI spend for Purser" }
     ]
   },
   {
@@ -660,7 +670,7 @@
     "download": "https://github.com/carmelosantana/kanboard-primer/releases/download/v1.2.1/Primer-1.2.1.zip",
     "sha256": "cd08a6b5907b7965b110a96bd62e7c911ceafc44f5a7535f84407f9242bfc70d",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" },
       { "plugin": "Broadside", "min_version": "1.0.0", "reason": "artifact embeds and the Markdown renderer" }
     ]
   },
@@ -738,7 +748,8 @@
     ],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "agent identities never approve" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" },
+      { "plugin": "McpServer", "min_version": "0.1.0", "reason": "MCP tools for agents" }
     ]
   },
   {
