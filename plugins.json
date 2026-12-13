@@ -1002,5 +1002,23 @@
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find polls in the command palette" }
     ]
+  },
+  {
+    "name": "Recall",
+    "title": "Recall",
+    "category": "Planning",
+    "author": "Carmelo Santana",
+    "description": "Turn what a finished task taught you into private flashcards and review each one before you forget it.",
+    "version": "0.1.0",
+    "added": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-recall",
+    "download": "https://github.com/carmelosantana/kanboard-recall/releases/download/v0.1.0/Recall-0.1.0.zip",
+    "sha256": "53a357fb309890965374fcff0f028eafe03c2137db00deb1cfafd718c379efef",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Recall in the command palette" }
+    ]
   }
 ]
