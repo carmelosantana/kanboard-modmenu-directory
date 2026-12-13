@@ -1020,5 +1020,23 @@
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Recall in the command palette" }
     ]
+  },
+  {
+    "name": "Passage",
+    "title": "Passage",
+    "category": "Planning",
+    "author": "Carmelo Santana",
+    "description": "Keep a trip's timeline in local time beside the bookings that are still open, and turn each into a task.",
+    "version": "0.1.0",
+    "added": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-passage",
+    "download": "https://github.com/carmelosantana/kanboard-passage/releases/download/v0.1.0/Passage-0.1.0.zip",
+    "sha256": "e9843e6f2aea8fd1848112265d58c8ecc32532b552f5852d58bfe940bf72e9b2",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find trips in the command palette" }
+    ]
   }
 ]
