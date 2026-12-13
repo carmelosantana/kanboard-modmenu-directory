@@ -779,13 +779,13 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Model Context Protocol server for Kanboard: AI agents use your boards, tasks and comments over HTTP or a stdio shim with personal tokens, per-user limits and an audit log. With AgentChat, agents also get project chat and path leases.",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "added": "2026-12-01",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-13",
     "compatible_version": ">=1.2.49",
     "homepage": "https://github.com/carmelosantana/kanboard-mcp-server",
-    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.4.1/McpServer-0.4.1.zip",
-    "sha256": "42dbca454d30663bc907cfe10aa5f0ddc47463c3a4aac19a47a5c6a98bafaf63",
+    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.4.2/McpServer-0.4.2.zip",
+    "sha256": "8f42e25866e541ba0a01c970b2429806d594ce802396be9c98147d9b565d8433",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
       { "plugin": "AgentChat", "min_version": "0.5.0", "reason": "Chat and lease tools" }
