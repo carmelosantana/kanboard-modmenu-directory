@@ -984,5 +984,23 @@
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Search project links in the command palette" }
     ]
+  },
+  {
+    "name": "Quorum",
+    "title": "Quorum",
+    "category": "Collaboration",
+    "author": "Carmelo Santana",
+    "description": "Ask project members which times work, see who can come and schedule the winner as a dated task.",
+    "version": "0.1.0",
+    "added": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-quorum",
+    "download": "https://github.com/carmelosantana/kanboard-quorum/releases/download/v0.1.0/Quorum-0.1.0.zip",
+    "sha256": "037ce418c42d96349e1613177dd3adacff45243ae1d74ec83e1bbb3b036cf409",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find polls in the command palette" }
+    ]
   }
 ]
