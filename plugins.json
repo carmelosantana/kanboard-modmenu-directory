@@ -1038,5 +1038,23 @@
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find trips in the command palette" }
     ]
+  },
+  {
+    "name": "Sprout",
+    "title": "Sprout",
+    "category": "Collaboration",
+    "author": "Carmelo Santana",
+    "description": "Share plant care in a project: see what needs water, log it in one tap and hand the plants off for a trip.",
+    "version": "0.1.0",
+    "added": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-sprout",
+    "download": "https://github.com/carmelosantana/kanboard-sprout/releases/download/v0.1.0/Sprout-0.1.0.zip",
+    "sha256": "022d003f3fb5ba48ee19a3765d3c7eb9866936f0a08dda05fc0bed0d430a4da1",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find plants in the command palette" }
+    ]
   }
 ]
