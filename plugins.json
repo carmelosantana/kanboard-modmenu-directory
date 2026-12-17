@@ -789,14 +789,14 @@
     "name": "McpServer",
     "category": "AI",
     "author": "Carmelo Santana",
-    "description": "Model Context Protocol server for Kanboard: AI agents use your boards, tasks and comments over HTTP or a stdio shim with personal tokens, per-user limits and an audit log. With AgentChat, agents also get project chat and path leases.",
-    "version": "0.4.3",
+    "description": "Connect agents to Kanboard over HTTP or stdio with named MCP tokens, project permissions and auditing. Discover tools provided by installed plugins. Personal API tokens no longer work for MCP.",
+    "version": "0.5.0",
     "added": "2026-12-01",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-17",
     "compatible_version": ">=1.2.49",
     "homepage": "https://github.com/carmelosantana/kanboard-mcp-server",
-    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.4.3/McpServer-0.4.3.zip",
-    "sha256": "d165e9df122956101127fd014a30a122e1b02893d7041deca765d59a605bebcf",
+    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.5.0/McpServer-0.5.0.zip",
+    "sha256": "4901e55b4c77438e2cadc1ae326d325c61700804598c439f428ad04d3b66063e",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
       { "plugin": "AgentChat", "min_version": "0.5.0", "reason": "Chat and lease tools" }
@@ -841,8 +841,8 @@
     "name": "Packet",
     "category": "Integrations",
     "author": "Carmelo Santana",
-    "description": "Accept website form submissions as Kanboard tasks.",
-    "version": "1.0.1",
+    "description": "Collect website submissions as Kanboard tasks. With McpServer 0.5, agents can validate form input and administrators can create disabled drafts.",
+    "version": "1.1.0",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-packet",
     "recommends": [
@@ -853,9 +853,9 @@
       }
     ],
     "added": "2026-12-07",
-    "last_updated": "2026-12-11",
-    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.0.1/Packet-1.0.1.zip",
-    "sha256": "31108127a60a09e27eebc92cf3a446447474427b6676d41789a0eec05a9982be"
+    "last_updated": "2026-12-17",
+    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.1.0/Packet-1.1.0.zip",
+    "sha256": "f4e682366f753a2783ead5b0459b41cd0c5cba23963832d4c5077594508c0cef"
   },
   {
     "title": "Lifeboat",
