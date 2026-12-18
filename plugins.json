@@ -12,7 +12,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-hello-harmozi",
     "download": "https://github.com/carmelosantana/kanboard-hello-harmozi/releases/download/v1.0.1/HelloHarmozi-1.0.1.zip",
     "sha256": "93eae1d8f18461f7009ff7b7a04b1140684d00739cc7586c153d0b4286df9de3",
-    "screenshots": ["assets/hello-harmozi/1.webp"]
+    "screenshots": ["assets/hello-harmozi/1.webp", "assets/hello-harmozi/1-dark.webp"]
   },
   {
     "title": "ModMenu",
@@ -30,7 +30,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" }
     ],
-    "screenshots": ["assets/mod-menu/1.webp", "assets/mod-menu/2.webp"]
+    "screenshots": ["assets/mod-menu/1.webp", "assets/mod-menu/2.webp", "assets/mod-menu/1-dark.webp"]
   },
   {
     "title": "ModMenu Updater",
@@ -45,7 +45,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu-updater",
     "download": "https://github.com/carmelosantana/kanboard-modmenu-updater/releases/download/v1.0.3/ModMenuUpdater-1.0.3.zip",
     "sha256": "f815ae80097749313be9d16d6ec0a54eaa58d66b2130edc9b16de15f924a75b3",
-    "screenshots": ["assets/mod-menu-updater/1.webp"],
+    "screenshots": ["assets/mod-menu-updater/1.webp", "assets/mod-menu-updater/1-dark.webp"],
     "requires": [
       { "plugin": "ModMenu", "min_version": "1.1.0", "reason": "Uses ModMenu's directory sources and archive checks." }
     ]
@@ -63,7 +63,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-shadcn-theme",
     "download": "https://github.com/carmelosantana/kanboard-shadcn-theme/releases/download/v1.3.0/ShadcnTheme-1.3.0.zip",
     "sha256": "6a6bc93e2e04818a8a1cf50f55b955647f12f702f81856af4afab26ba85859ee",
-    "screenshots": ["assets/shadcn-theme/1.webp", "assets/shadcn-theme/2.webp", "assets/shadcn-theme/3.webp"],
+    "screenshots": ["assets/shadcn-theme/1.webp", "assets/shadcn-theme/2.webp", "assets/shadcn-theme/3.webp", "assets/shadcn-theme/1-dark.webp"],
     "recommends": [
       { "plugin": "Steward", "min_version": "1.0.0", "reason": "site logo, favicon and name" }
     ],
@@ -82,6 +82,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-harbor",
     "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.8.0/Harbor-2.8.0.zip",
     "sha256": "52744684240b252766d29794668cea9b83490e152df3107f59762b1571659d61",
+    "screenshots": ["assets/harbor/1.webp", "assets/harbor/2.webp", "assets/harbor/1-dark.webp"],
     "recommends": [
       { "plugin": "Steward", "min_version": "1.2.0", "reason": "layout wrappers stack (Harbor D7)" }
     ],
@@ -101,6 +102,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-pwa",
     "download": "https://github.com/carmelosantana/kanboard-pwa/releases/download/v1.0.2/Pwa-1.0.2.zip",
     "sha256": "08a379fe13b41ad7e8c20101a48fd67d5a6b81d046df6ccb475e553619da4111",
+    "screenshots": ["assets/pwa/1.webp", "assets/pwa/1-dark.webp"],
     "requires": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "Provides theme colors and the phone layout." }
     ]
@@ -121,7 +123,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies theme tokens and typed confirmation styles to the bulk delete interface." }
     ],
-    "screenshots": ["assets/bulk-project-delete/1.webp", "assets/bulk-project-delete/2.webp"]
+    "screenshots": ["assets/bulk-project-delete/1.webp", "assets/bulk-project-delete/2.webp", "assets/bulk-project-delete/1-dark.webp"]
   },
   {
     "title": "Feature Sync",
@@ -139,7 +141,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the Feature Sync wizard." }
     ],
-    "screenshots": ["assets/feature-sync/1.webp", "assets/feature-sync/2.webp"]
+    "screenshots": ["assets/feature-sync/1.webp", "assets/feature-sync/2.webp", "assets/feature-sync/1-dark.webp"]
   },
   {
     "title": "AI Connector",
@@ -154,7 +156,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-ai-connector",
     "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.10.3/AiConnector-1.10.3.zip",
     "sha256": "031380044585ac70a602ecb660d37a5600c80e47836848982c7955278a2fd72e",
-    "screenshots": ["assets/ai-connector/1.webp", "assets/ai-connector/2.webp", "assets/ai-connector/3.webp"],
+    "screenshots": ["assets/ai-connector/1.webp", "assets/ai-connector/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the AI settings page with the settings kit" }
     ]
@@ -172,7 +174,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-subtask-generator",
     "download": "https://github.com/carmelosantana/kanboard-subtask-generator/releases/download/v1.4.1/SubtaskGenerator-1.4.1.zip",
     "sha256": "184bd8f8a13ba340a37bda7d3caa98df8b78472246417167a41d79186da90624",
-    "screenshots": ["assets/subtask-generator/1.webp", "assets/subtask-generator/2.webp"],
+    "screenshots": ["assets/subtask-generator/1.webp", "assets/subtask-generator/1-dark.webp"],
     "requires": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "provides the AI provider backend, and attributes its AI spend for Purser" }
     ],
@@ -196,7 +198,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the calendar with suite design tokens" }
     ],
-    "screenshots": ["assets/calendar-plugin/1.webp", "assets/calendar-plugin/2.webp"]
+    "screenshots": ["assets/calendar-plugin/1.webp", "assets/calendar-plugin/2.webp", "assets/calendar-plugin/1-dark.webp"]
   },
   {
     "title": "Dependency",
@@ -211,7 +213,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-dependency",
     "download": "https://github.com/carmelosantana/kanboard-dependency/releases/download/v1.1.1/DependencyPlugin-1.1.1.zip",
     "sha256": "86073bf36aad8e81a8fae44fe59df2a4d03d8b0944d1c7653d0e37c1bfa6e8ae",
-    "screenshots": ["assets/dependency-plugin/1.webp", "assets/dependency-plugin/2.webp"],
+    "screenshots": ["assets/dependency-plugin/1.webp", "assets/dependency-plugin/2.webp", "assets/dependency-plugin/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "adds blocked/blocker badges on calendar events" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme tokens for dependency badges and status pills" }
@@ -230,7 +232,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-scheduler",
     "download": "https://github.com/carmelosantana/kanboard-scheduler/releases/download/v1.1.1/SchedulerPlugin-1.1.1.zip",
     "sha256": "139709428258cebd2a8f22994cbd001fd0af97f15e5e5f8e83aa8e6a903976a6",
-    "screenshots": ["assets/scheduler-plugin/1.webp", "assets/scheduler-plugin/2.webp"],
+    "screenshots": ["assets/scheduler-plugin/1.webp", "assets/scheduler-plugin/2.webp", "assets/scheduler-plugin/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "shows the auto-moved badge on calendar events" },
       { "plugin": "DependencyPlugin", "reason": "lets the scheduler skip blocked tasks" },
@@ -250,7 +252,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-kensho",
     "download": "https://github.com/carmelosantana/kanboard-kensho/releases/download/v1.4.0/Kensho-1.4.0.zip",
     "sha256": "7ec154830dd2728983bdeb676fb3ed73333d2b1bb7027f6ccef3539cc7fe5985",
-    "screenshots": ["assets/kensho/1.webp"],
+    "screenshots": ["assets/kensho/1.webp", "assets/kensho/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "AI-assisted area proposal, goal clarification, and reflective narrative (Kensho works fully manually without it), and attributes its AI spend for Purser" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "shared theme tokens and UI primitives" }
@@ -269,7 +271,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-time-block",
     "download": "https://github.com/carmelosantana/kanboard-time-block/releases/download/v1.1.1/TimeBlock-1.1.1.zip",
     "sha256": "635b6758feec1cc1e081d02c0da439418237de9498524167b6c6a8b21b8048d3",
-    "screenshots": ["assets/time-block/1.webp", "assets/time-block/2.webp"],
+    "screenshots": ["assets/time-block/1.webp", "assets/time-block/2.webp", "assets/time-block/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.2.0", "reason": "renders time blocks on the calendar week/day views" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "provides theme tokens for the task panel and board badge" }
@@ -288,7 +290,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-time-report",
     "download": "https://github.com/carmelosantana/kanboard-time-report/releases/download/v1.11.0/TimeReport-1.11.0.zip",
     "sha256": "2979dccc3987650c7510ad605cb6a1ee7bcb4cc5590768881fe86ddbe8af9ea5",
-    "screenshots": ["assets/time-report/1.webp", "assets/time-report/2.webp"],
+    "screenshots": ["assets/time-report/1.webp", "assets/time-report/2.webp", "assets/time-report/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "adds an AI narrative summary of the completed work (the report works fully without it), and attributes its AI spend for Purser" },
       { "plugin": "Agents", "min_version": "0.3.0", "reason": "adds party XP totals: an owner's level includes their agents' work (progress works fully without it)" },
@@ -308,7 +310,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-time-invoice",
     "download": "https://github.com/carmelosantana/kanboard-time-invoice/releases/download/v1.6.0/TimeInvoice-1.6.0.zip",
     "sha256": "a10c2b5a01092c9afa7aff2ee30cd1baa74b66b2503ea286dc5cdacde65a4cfc",
-    "screenshots": ["assets/time-invoice/1.webp"],
+    "screenshots": ["assets/time-invoice/1.webp", "assets/time-invoice/1-dark.webp"],
     "requires": [
       { "plugin": "TimeReport", "min_version": "1.4.0", "reason": "supplies the deduped, correctly-attributed hours aggregate (report()) and breakdown[].task_ids used for invoice line items and AI cover-note context" }
     ],
@@ -333,7 +335,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies the suite theme to Kanboard pages that display Agents." }
     ],
-    "screenshots": ["assets/agents/1.webp", "assets/agents/2.webp"]
+    "screenshots": ["assets/agents/1.webp", "assets/agents/2.webp", "assets/agents/1-dark.webp"]
   },
   {
     "title": "Battle Lobby",
@@ -348,11 +350,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-battle-lobby",
     "download": "https://github.com/carmelosantana/kanboard-battle-lobby/releases/download/v1.2.0/BattleLobby-1.2.0.zip",
     "sha256": "46b2f3790847064033d602cc8704d95e78a8969453e9cf2b636b36e07cf847a4",
-    "screenshots": [
-      "https://raw.githubusercontent.com/carmelosantana/kanboard-battle-lobby/v1.1.0/docs/themed-screenshots/screenshots/board.webp",
-      "https://raw.githubusercontent.com/carmelosantana/kanboard-battle-lobby/v1.1.0/docs/themed-screenshots/screenshots/login.webp",
-      "https://raw.githubusercontent.com/carmelosantana/kanboard-battle-lobby/v1.1.0/docs/themed-screenshots/screenshots/e2e-victory.webp"
-    ],
+    "screenshots": ["assets/battle-lobby/1.webp", "assets/battle-lobby/2.webp", "assets/battle-lobby/1-dark.webp"],
     "conflicts": ["ShadcnTheme", "Harbor"]
   },
   {
@@ -368,7 +366,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-presence",
     "download": "https://github.com/carmelosantana/kanboard-presence/releases/download/v1.3.0/Presence-1.3.0.zip",
     "sha256": "0106e9ab0e81779e1d54fdc71702b2705c028a6e68fded472a834553de7fd490",
-    "screenshots": ["assets/presence/1.webp"],
+    "screenshots": ["assets/presence/1.webp", "assets/presence/1-dark.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.3.2", "reason": "badges agent users as bots and lights them on their JSON-RPC calls" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme colours for avatar status dots and bot badges" }
@@ -387,7 +385,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-chicane",
     "download": "https://github.com/carmelosantana/kanboard-chicane/releases/download/v1.2.1/Chicane-1.2.1.zip",
     "sha256": "7add8b4b249baafb8c0b38c2c4254b0b073d96391810289b425255e131d70db0",
-    "screenshots": ["assets/chicane/1.webp", "assets/chicane/2.webp"],
+    "screenshots": ["assets/chicane/1.webp", "assets/chicane/2.webp", "assets/chicane/1-dark.webp"],
     "recommends": [
       { "plugin": "Presence", "min_version": "1.0.0", "reason": "shows which project members are online beside the track" },
       { "plugin": "Agents", "min_version": "0.4.1", "reason": "badges agent-driven cars as bots" },
@@ -412,7 +410,7 @@
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Shared theme tokens and board styles." }
     ],
-    "screenshots": ["assets/bigboard/1.webp", "assets/bigboard/2.webp"]
+    "screenshots": ["assets/bigboard/1.webp", "assets/bigboard/2.webp", "assets/bigboard/1-dark.webp"]
   },
   {
     "title": "Pulse",
@@ -427,7 +425,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-pulse",
     "download": "https://github.com/carmelosantana/kanboard-pulse/releases/download/v1.2.0/Pulse-1.2.0.zip",
     "sha256": "994b224aae41060216593fb169316031940fda7879b75d1aeb33cb2489d3104b",
-    "screenshots": ["assets/pulse/1.webp"],
+    "screenshots": ["assets/pulse/1.webp", "assets/pulse/2.webp", "assets/pulse/1-dark.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.4.1", "reason": "shows your agents' graphs next to yours" },
       { "plugin": "Harbor", "min_version": "2.4.0", "reason": "themes the heatmap and legend with chart colours" },
@@ -447,7 +445,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-resend",
     "download": "https://github.com/carmelosantana/kanboard-resend/releases/download/v1.1.1/Resend-1.1.1.zip",
     "sha256": "6fe0e68d29427e85ab1ac21e66163ad8da9cc189ce648deb9deabf14abe4b154",
-    "screenshots": ["assets/resend/1.webp"],
+    "screenshots": ["assets/resend/1.webp", "assets/resend/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "the shared admin settings layout; the settings page works with core styles without it" }
     ]
@@ -465,7 +463,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-agent-chat",
     "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.6.0/AgentChat-0.6.0.zip",
     "sha256": "b507c5437e0305a5dce796739a77a23a097fe6623ffd65dcd6d6ef2d3dc582d6",
-    "screenshots": ["assets/agent-chat/1.webp"],
+    "screenshots": ["assets/agent-chat/1.webp", "assets/agent-chat/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "Project bot answers, and attributes its AI spend for Purser" },
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "Agent badges" },
@@ -485,7 +483,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-steward",
     "download": "https://github.com/carmelosantana/kanboard-steward/releases/download/v1.4.1/Steward-1.4.1.zip",
     "sha256": "c3834a61eebf76ab04a2ced4fb58aaa9285f6d8611c63cb63c8a3737b796a4d8",
-    "screenshots": ["assets/steward/1.webp", "assets/steward/2.webp"],
+    "screenshots": ["assets/steward/1.webp", "assets/steward/2.webp", "assets/steward/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "admin settings layout and theme tokens" },
       { "plugin": "Resend", "min_version": "1.0.0", "reason": "a working email transport for the test-email button" }
@@ -504,6 +502,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-vault",
     "download": "https://github.com/carmelosantana/kanboard-vault/releases/download/v1.3.1/Vault-1.3.1.zip",
     "sha256": "5fca24dd8ce064188092c7ad19dd4ce187ee1f1b738efdbcf42914d387aaaf6e",
+    "screenshots": ["assets/vault/1.webp", "assets/vault/1-dark.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.3.2", "reason": "creates the agent users that Vault lets read granted entries through the API" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "the shared admin settings layout; Vault's settings work with core styles without it" }
@@ -522,7 +521,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-lan-party",
     "download": "https://github.com/carmelosantana/kanboard-lan-party/releases/download/v0.6.0/LanParty-0.6.0.zip",
     "sha256": "74b6144d89e2be5a69f6848b8674ae96a3aa004ec4d1e321224b406555946037",
-    "screenshots": ["assets/lan-party/1.webp", "assets/lan-party/2.webp", "assets/lan-party/3.webp", "assets/lan-party/4.webp"],
+    "screenshots": ["assets/lan-party/1.webp", "assets/lan-party/2.webp", "assets/lan-party/1-dark.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "keeps agent users off the leaderboards" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "draws the game library with the suite's design system" }
@@ -541,6 +540,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-deed",
     "download": "https://github.com/carmelosantana/kanboard-deed/releases/download/v1.2.1/Deed-1.2.1.zip",
     "sha256": "270cdb1818bdb7a3fac9dec0d728e0a65305846d79b69debac1e3ae67497eaa9",
+    "screenshots": ["assets/deed/1.webp", "assets/deed/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Deed settings page." }
     ]
@@ -558,6 +558,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-windowsill",
     "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.3.2/Windowsill-0.3.2.zip",
     "sha256": "7eb3c90f0229ac17fb5b75f02dfb1f79a25c55f313a05b23921e8146e92e7914",
+    "screenshots": ["assets/windowsill/1.webp", "assets/windowsill/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the dashboard weather widget" }
     ]
@@ -575,6 +576,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-gumshoe",
     "download": "https://github.com/carmelosantana/kanboard-gumshoe/releases/download/v1.1.3/Gumshoe-1.1.3.zip",
     "sha256": "e978e314b7db3b047ad802b371bd86263d7bff8793e59969e245701f637c4694",
+    "screenshots": ["assets/gumshoe/1.webp", "assets/gumshoe/1-dark.webp"],
     "requires": [
       {
         "plugin": "Vault",
@@ -600,6 +602,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-foreman",
     "download": "https://github.com/carmelosantana/kanboard-foreman/releases/download/v1.1.1/Foreman-1.1.1.zip",
     "sha256": "867a7f9e1bef6b93adeb2430b4cc176c663a80c992f2726ef7869627c40372b1",
+    "screenshots": ["assets/foreman/1.webp", "assets/foreman/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Provides shared styles for the Jobs page." }
     ]
@@ -617,6 +620,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-switchboard",
     "download": "https://github.com/carmelosantana/kanboard-switchboard/releases/download/v1.4.0/Switchboard-1.4.0.zip",
     "sha256": "b1e11264a6c87488cb370e4285ec1f0db26af5819592a7a1c4c870c6e8500295",
+    "screenshots": ["assets/switchboard/1.webp", "assets/switchboard/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.7.0", "reason": "uses Harbor's tokens and dialog styling when installed" }
     ]
@@ -634,6 +638,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-hotdog-press",
     "download": "https://github.com/carmelosantana/kanboard-hotdog-press/releases/download/v0.3.0/HotDogPress-0.3.0.zip",
     "sha256": "164fce441949ef0d2a47995cb4350665c0525c1312e21741b8f031f22afbd2a3",
+    "screenshots": ["assets/hot-dog-press/1.webp", "assets/hot-dog-press/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the zine editor and lists." }
     ]
@@ -651,6 +656,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-broadside",
     "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.3.1/Broadside-1.3.1.zip",
     "sha256": "a6f7428d9cc939c3f41da3229048700cebe431eea348f27cc22aa10c5f917322",
+    "screenshots": ["assets/broadside/1.webp", "assets/broadside/2.webp", "assets/broadside/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme for artifact pages" },
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract, and attributes its AI spend for Purser" }
@@ -669,6 +675,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-primer",
     "download": "https://github.com/carmelosantana/kanboard-primer/releases/download/v1.2.1/Primer-1.2.1.zip",
     "sha256": "cd08a6b5907b7965b110a96bd62e7c911ceafc44f5a7535f84407f9242bfc70d",
+    "screenshots": ["assets/primer/1.webp", "assets/primer/2.webp", "assets/primer/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" },
       { "plugin": "Broadside", "min_version": "1.0.0", "reason": "artifact embeds and the Markdown renderer" }
@@ -687,6 +694,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-diorama",
     "download": "https://github.com/carmelosantana/kanboard-diorama/releases/download/v1.1.0/Diorama-1.1.0.zip",
     "sha256": "bd4bb9c278afb5683368580fd76062fc3f856b20a2fc8834335d4549b1a2b64f",
+    "screenshots": ["assets/diorama/1.webp", "assets/diorama/1-dark.webp"],
     "requires": [
       { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens, components and the app shell for the Studio page" }
     ],
@@ -707,6 +715,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-retro",
     "download": "https://github.com/carmelosantana/kanboard-retro/releases/download/v1.1.0/Retro-1.1.0.zip",
     "sha256": "a956342c9d73f73a6f13b4d3b704d2327bda2738ca8264c4ae9d388c4ae3d511",
+    "screenshots": ["assets/retro/1.webp", "assets/retro/1-dark.webp"],
     "requires": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Provides the preset registration hook" }
     ]
@@ -724,6 +733,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-street-deal",
     "download": "https://github.com/carmelosantana/kanboard-street-deal/releases/download/v1.2.0/StreetDeal-1.2.0.zip",
     "sha256": "d9007287c110b5d1079cb98e4d09916da01ca6151924aa6a8a14c2175d6cc3d5",
+    "screenshots": ["assets/street-deal/1.webp", "assets/street-deal/1-dark.webp"],
     "recommends": [
       { "plugin": "LanParty", "min_version": "0.4.0", "reason": "shares scores on LAN Party lists" },
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "routes agent players to the Bots list" }
@@ -742,6 +752,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-deploy",
     "download": "https://github.com/carmelosantana/kanboard-deploy/releases/download/v1.0.2/Deploy-1.0.2.zip",
     "sha256": "dc482f5eaf190a93afa36699f847ca0a47a8c167197c9b57dc6a0b328420b28a",
+    "screenshots": ["assets/deploy/1.webp", "assets/deploy/1-dark.webp"],
     "requires": [
       { "plugin": "Vault", "min_version": "1.1.0", "reason": "holds the Dokploy API key" },
       { "plugin": "Foreman", "min_version": "1.0.0", "reason": "follows running deploys" }
@@ -765,6 +776,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-purser",
     "download": "https://github.com/carmelosantana/kanboard-purser/releases/download/v1.0.1/Purser-1.0.1.zip",
     "sha256": "a7059dafe9bc90209db2a5107ee01fd19d60006c0b5eeb0ea3db47683e12948f",
+    "screenshots": ["assets/purser/1.webp", "assets/purser/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "records Kanboard's own AI calls" },
       { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for the Purser pages" }
@@ -797,6 +809,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-mcp-server",
     "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.6.1/McpServer-0.6.1.zip",
     "sha256": "f00a2550fdc297c574cc429f1909f30fb5111230f0b330503e0125c6bc59ef34",
+    "screenshots": ["assets/mcp-server/1.webp", "assets/mcp-server/2.webp", "assets/mcp-server/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
       { "plugin": "AgentChat", "min_version": "0.5.0", "reason": "Chat and lease tools" }
@@ -815,6 +828,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-checksum",
     "download": "https://github.com/carmelosantana/kanboard-checksum/releases/download/v1.1.0/Checksum-1.1.0.zip",
     "sha256": "5a51d70a6f726fc3e0534e77d9e54ddef53c00c918d5ae462d076174406b86b6",
+    "screenshots": ["assets/checksum/1.webp", "assets/checksum/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "kit components, action registry and phone Apps entry" }
     ]
@@ -832,6 +846,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-reckoner",
     "download": "https://github.com/carmelosantana/kanboard-reckoner/releases/download/v1.1.0/Reckoner-1.1.0.zip",
     "sha256": "be4355bca97a4f761144a5c2a0411a2cbf0c1ff7fa9dbacfe764a1bb624aa465",
+    "screenshots": ["assets/reckoner/1.webp", "assets/reckoner/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "floating stage, panes, action registry and phone Apps entry" }
     ]
@@ -855,7 +870,8 @@
     "added": "2026-12-07",
     "last_updated": "2026-12-17",
     "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.1.0/Packet-1.1.0.zip",
-    "sha256": "f4e682366f753a2783ead5b0459b41cd0c5cba23963832d4c5077594508c0cef"
+    "sha256": "f4e682366f753a2783ead5b0459b41cd0c5cba23963832d4c5077594508c0cef",
+    "screenshots": ["assets/packet/1.webp", "assets/packet/1-dark.webp"]
   },
   {
     "title": "Lifeboat",
@@ -870,6 +886,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-lifeboat",
     "download": "https://github.com/carmelosantana/kanboard-lifeboat/releases/download/v0.3.5/Lifeboat-0.3.5.zip",
     "sha256": "08a226ef280c5aafd173010235007b34fea572328caaeb537a031dd1f293fb97",
+    "screenshots": ["assets/lifeboat/1.webp", "assets/lifeboat/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Lifeboat admin tools with the settings kit and theme tokens." }
     ]
@@ -886,7 +903,8 @@
     "added": "2026-12-10",
     "last_updated": "2026-12-10",
     "download": "https://github.com/carmelosantana/kanboard-sqlite-indexes/releases/download/v0.1.0/SqliteIndexes-0.1.0.zip",
-    "sha256": "866b138b8b5f33253f23f6e29ec67ecde9cdbd60be775d726648a1cf50a63244"
+    "sha256": "866b138b8b5f33253f23f6e29ec67ecde9cdbd60be775d726648a1cf50a63244",
+    "screenshots": ["assets/sqlite-indexes/1.webp", "assets/sqlite-indexes/1-dark.webp"]
   },
   {
     "name": "Cadence",
@@ -901,6 +919,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-cadence",
     "download": "https://github.com/carmelosantana/kanboard-cadence/releases/download/v0.1.0/Cadence-0.1.0.zip",
     "sha256": "983ad44044c52757e1b09ff1db0161975ba1af54c91d7861572c08ad2ad9487b",
+    "screenshots": ["assets/cadence/1.webp", "assets/cadence/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "Theme and layout tokens" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Open Cadence from the command palette" }
@@ -919,6 +938,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-larder",
     "download": "https://github.com/carmelosantana/kanboard-larder/releases/download/v0.1.0/Larder-0.1.0.zip",
     "sha256": "07e84dd7b180929dc5fb5262af4ec91a0f2201451b24ecb2efdb3d1268af00c7",
+    "screenshots": ["assets/larder/1.webp", "assets/larder/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "Project app launcher and shared palette" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Command palette navigation" }
@@ -937,6 +957,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-locker",
     "download": "https://github.com/carmelosantana/kanboard-locker/releases/download/v0.1.0/Locker-0.1.0.zip",
     "sha256": "b231dc8830b755ba644554c1ce363fd87aee09ad4c3e209c214fc730daf0b95f",
+    "screenshots": ["assets/locker/1.webp", "assets/locker/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Locker from the command palette" }
@@ -955,6 +976,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-kin",
     "download": "https://github.com/carmelosantana/kanboard-kin/releases/download/v0.1.0/Kin-0.1.0.zip",
     "sha256": "a846a6c6e894af20d7701b74785904ac89b15201fc59f665a74ae50f9728ebaa",
+    "screenshots": ["assets/kin/1.webp", "assets/kin/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Kin in the command palette" }
@@ -973,6 +995,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-tally",
     "download": "https://github.com/carmelosantana/kanboard-tally/releases/download/v0.1.0/Tally-0.1.0.zip",
     "sha256": "930c717a84eae6a35435accfc0fafc417c783a624226243e9c478c8169ae0214",
+    "screenshots": ["assets/tally/1.webp", "assets/tally/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Tally in the command palette" }
@@ -991,6 +1014,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-shelf",
     "download": "https://github.com/carmelosantana/kanboard-shelf/releases/download/v0.1.0/Shelf-0.1.0.zip",
     "sha256": "93705d3cb176a6c59163c4958564bf000413fb90bf0882b1f19dc90ac0b05b17",
+    "screenshots": ["assets/shelf/1.webp", "assets/shelf/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Search project links in the command palette" }
@@ -1009,6 +1033,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-quorum",
     "download": "https://github.com/carmelosantana/kanboard-quorum/releases/download/v0.1.0/Quorum-0.1.0.zip",
     "sha256": "037ce418c42d96349e1613177dd3adacff45243ae1d74ec83e1bbb3b036cf409",
+    "screenshots": ["assets/quorum/1.webp", "assets/quorum/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find polls in the command palette" }
@@ -1027,6 +1052,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-recall",
     "download": "https://github.com/carmelosantana/kanboard-recall/releases/download/v0.1.0/Recall-0.1.0.zip",
     "sha256": "53a357fb309890965374fcff0f028eafe03c2137db00deb1cfafd718c379efef",
+    "screenshots": ["assets/recall/1.webp", "assets/recall/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Recall in the command palette" }
@@ -1045,6 +1071,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-passage",
     "download": "https://github.com/carmelosantana/kanboard-passage/releases/download/v0.1.0/Passage-0.1.0.zip",
     "sha256": "e9843e6f2aea8fd1848112265d58c8ecc32532b552f5852d58bfe940bf72e9b2",
+    "screenshots": ["assets/passage/1.webp", "assets/passage/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find trips in the command palette" }
@@ -1063,6 +1090,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-sprout",
     "download": "https://github.com/carmelosantana/kanboard-sprout/releases/download/v0.1.0/Sprout-0.1.0.zip",
     "sha256": "022d003f3fb5ba48ee19a3765d3c7eb9866936f0a08dda05fc0bed0d430a4da1",
+    "screenshots": ["assets/sprout/1.webp", "assets/sprout/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find plants in the command palette" }
