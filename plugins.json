@@ -638,7 +638,7 @@
     "homepage": "https://github.com/carmelosantana/kanboard-hotdog-press",
     "download": "https://github.com/carmelosantana/kanboard-hotdog-press/releases/download/v0.3.1/HotDogPress-0.3.1.zip",
     "sha256": "7533210cb5fed56257c60e05a400c57b295431973d9e7f528493ee05d92aeb2c",
-    "screenshots": ["assets/hot-dog-press/1.webp", "assets/hot-dog-press/1-dark.webp"],
+    "screenshots": ["assets/hot-dog-press/1.webp", "assets/hot-dog-press/2.webp", "assets/hot-dog-press/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the zine editor and lists." }
     ]
