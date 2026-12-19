@@ -451,16 +451,18 @@
     "category": "Integrations",
     "author": "Carmelo Santana",
     "description": "Sends all Kanboard email through the Resend HTTP API. Admins set the API key, which is never shown again after saving, plus an optional sender on a Settings page, then choose resend as the email transport.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-11-18",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-resend",
-    "download": "https://github.com/carmelosantana/kanboard-resend/releases/download/v1.1.1/Resend-1.1.1.zip",
-    "sha256": "6fe0e68d29427e85ab1ac21e66163ad8da9cc189ce648deb9deabf14abe4b154",
+    "download": "https://github.com/carmelosantana/kanboard-resend/releases/download/v1.2.0/Resend-1.2.0.zip",
+    "sha256": "56a7ee3d2bc947a4ff42b5482205ccca83ef4bfe7506dc88d7bf6eb4f3540ce7",
     "screenshots": ["assets/resend/1.webp", "assets/resend/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "the shared admin settings layout; the settings page works with core styles without it" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "the shared admin settings layout; the settings page works with core styles without it" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents check the mail setup" },
+      { "plugin": "Steward", "min_version": "1.5.0", "reason": "sends a test email and reports whether Resend accepted it" }
     ]
   },
   {
@@ -469,18 +471,19 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "A chat room for every project, with an optional project bot that answers from the project's tasks, comments and knowledge base, citing its sources, and an ask-the-bot drawer on each task. People chat works on its own; the bot needs AiConnector.",
-    "version": "0.6.1",
+    "version": "0.7.0",
     "added": "2026-11-20",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-agent-chat",
-    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.6.1/AgentChat-0.6.1.zip",
-    "sha256": "02da10546a6c91fd61de21978c6cf0f7ad0953e8d0e2fc767d47f0294bc917b5",
+    "download": "https://github.com/carmelosantana/kanboard-agent-chat/releases/download/v0.7.0/AgentChat-0.7.0.zip",
+    "sha256": "dbb0d30a7c66ad07dc3fb131193b458836efa7816cc20961db7dd2b5a48d3db2",
     "screenshots": ["assets/agent-chat/1.webp", "assets/agent-chat/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "Project bot answers, and attributes its AI spend for Purser" },
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "Agent badges" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings pages and chat colours follow the suite's design system" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings pages and chat colours follow the suite's design system" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "chat and knowledge tools for agents" }
     ]
   },
   {
@@ -762,13 +765,13 @@
     "category": "Integrations",
     "author": "Carmelo Santana",
     "description": "Deploy to Dokploy from Kanboard: map Dokploy services to projects, request deploys, redeploys and environment changes from tasks, and require human approval for protected targets.",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "added": "2026-11-30",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-deploy",
-    "download": "https://github.com/carmelosantana/kanboard-deploy/releases/download/v1.0.2/Deploy-1.0.2.zip",
-    "sha256": "dc482f5eaf190a93afa36699f847ca0a47a8c167197c9b57dc6a0b328420b28a",
+    "download": "https://github.com/carmelosantana/kanboard-deploy/releases/download/v1.1.0/Deploy-1.1.0.zip",
+    "sha256": "c515048a302393b21506eac729dd047ddd83d3b792cf0e54bad84c1416a3e1ad",
     "screenshots": ["assets/deploy/1.webp", "assets/deploy/1-dark.webp"],
     "requires": [
       { "plugin": "Vault", "min_version": "1.1.0", "reason": "holds the Dokploy API key" },
@@ -777,7 +780,7 @@
     "recommends": [
       { "plugin": "Agents", "min_version": "0.5.0", "reason": "agent identities never approve" },
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" },
-      { "plugin": "McpServer", "min_version": "0.1.0", "reason": "MCP tools for agents" }
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "MCP tools for agents" }
     ]
   },
   {
@@ -820,13 +823,13 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Connect agents to Kanboard over HTTP or stdio with named MCP tokens, project permissions and auditing. Discover tools provided by installed plugins. Personal API tokens no longer work for MCP.",
-    "version": "0.7.0",
+    "version": "0.7.1",
     "added": "2026-12-01",
     "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.49",
     "homepage": "https://github.com/carmelosantana/kanboard-mcp-server",
-    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.7.0/McpServer-0.7.0.zip",
-    "sha256": "fc272bdf92f923922261fc803d16bf4ec3d5e770c0e6b78cc76777f599aeecff",
+    "download": "https://github.com/carmelosantana/kanboard-mcp-server/releases/download/v0.7.1/McpServer-0.7.1.zip",
+    "sha256": "90fe60aeb2002160a81719ad35a78c14facbcd7f1e4217d1c77b8002cd6321cc",
     "screenshots": ["assets/mcp-server/1.webp", "assets/mcp-server/2.webp", "assets/mcp-server/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
@@ -1029,17 +1032,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "Save project links, build a personal reading queue and connect references to tasks.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-shelf",
-    "download": "https://github.com/carmelosantana/kanboard-shelf/releases/download/v0.1.0/Shelf-0.1.0.zip",
-    "sha256": "93705d3cb176a6c59163c4958564bf000413fb90bf0882b1f19dc90ac0b05b17",
+    "download": "https://github.com/carmelosantana/kanboard-shelf/releases/download/v0.2.0/Shelf-0.2.0.zip",
+    "sha256": "3c154ad5e64df549f9e333521d3f6f7abdf634523e9b4ec444506bef8f83a0b6",
     "screenshots": ["assets/shelf/1.webp", "assets/shelf/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Search project links in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Search project links in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents save and find project links" }
     ]
   },
   {
@@ -1048,17 +1052,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "Ask project members which times work, see who can come and schedule the winner as a dated task.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-quorum",
-    "download": "https://github.com/carmelosantana/kanboard-quorum/releases/download/v0.1.0/Quorum-0.1.0.zip",
-    "sha256": "037ce418c42d96349e1613177dd3adacff45243ae1d74ec83e1bbb3b036cf409",
+    "download": "https://github.com/carmelosantana/kanboard-quorum/releases/download/v0.2.0/Quorum-0.2.0.zip",
+    "sha256": "7b0172db173e94cc099b046218915997a9062d1fd76cdf93d34f238c6f3d231f",
     "screenshots": ["assets/quorum/1.webp", "assets/quorum/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find polls in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find polls in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents run and answer meeting polls" }
     ]
   },
   {
@@ -1067,17 +1072,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Turn what a finished task taught you into private flashcards and review each one before you forget it.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-recall",
-    "download": "https://github.com/carmelosantana/kanboard-recall/releases/download/v0.1.0/Recall-0.1.0.zip",
-    "sha256": "53a357fb309890965374fcff0f028eafe03c2137db00deb1cfafd718c379efef",
+    "download": "https://github.com/carmelosantana/kanboard-recall/releases/download/v0.2.0/Recall-0.2.0.zip",
+    "sha256": "172cb709bbe62b3d8279e01449bd4d6220aba37678a69e5fa8833af0f964c890",
     "screenshots": ["assets/recall/1.webp", "assets/recall/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Recall in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Recall in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents make and review your flashcards" }
     ]
   },
   {
@@ -1086,17 +1092,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Keep a trip's timeline in local time beside the bookings that are still open, and turn each into a task.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-passage",
-    "download": "https://github.com/carmelosantana/kanboard-passage/releases/download/v0.1.0/Passage-0.1.0.zip",
-    "sha256": "e9843e6f2aea8fd1848112265d58c8ecc32532b552f5852d58bfe940bf72e9b2",
+    "download": "https://github.com/carmelosantana/kanboard-passage/releases/download/v0.2.0/Passage-0.2.0.zip",
+    "sha256": "64595468d83c6c0b894d30e9f5af065ee73dc788077830b633b4b14d348e35c4",
     "screenshots": ["assets/passage/1.webp", "assets/passage/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find trips in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find trips in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents plan trips and track bookings" }
     ]
   },
   {
@@ -1105,17 +1112,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "Share plant care in a project: see what needs water, log it in one tap and hand the plants off for a trip.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-sprout",
-    "download": "https://github.com/carmelosantana/kanboard-sprout/releases/download/v0.1.0/Sprout-0.1.0.zip",
-    "sha256": "022d003f3fb5ba48ee19a3765d3c7eb9866936f0a08dda05fc0bed0d430a4da1",
+    "download": "https://github.com/carmelosantana/kanboard-sprout/releases/download/v0.2.0/Sprout-0.2.0.zip",
+    "sha256": "6ee8df925fa1f9519d3ca4b251d4244524dc8061855ccdf49dd51d1ecb4e5f36",
     "screenshots": ["assets/sprout/1.webp", "assets/sprout/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find plants in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find plants in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents see and log plant care" }
     ]
   },
   {
