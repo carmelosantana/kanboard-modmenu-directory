@@ -192,15 +192,16 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Drag-and-drop calendar view: tasks by due date, across all projects or per project. Month, week, day, and agenda views, an unscheduled sidebar, filters, and overdue highlighting. Plugins can contribute their own events via the calendarEventSources hook.",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "added": "2026-07-05",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-calendar",
-    "download": "https://github.com/carmelosantana/kanboard-calendar/releases/download/v1.4.0/CalendarPlugin-1.4.0.zip",
-    "sha256": "4974e77a5895d63cd215a1d97441059e65366cc58d1aca06e91832d5074a4fec",
+    "download": "https://github.com/carmelosantana/kanboard-calendar/releases/download/v1.5.0/CalendarPlugin-1.5.0.zip",
+    "sha256": "79f7d24cdd5749201cb2828fe7a852e5baa9a2aa0566a84791cb99e3c425ad33",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the calendar with suite design tokens" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the calendar with suite design tokens" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read the agenda" }
     ],
     "screenshots": ["assets/calendar-plugin/1.webp", "assets/calendar-plugin/2.webp", "assets/calendar-plugin/1-dark.webp"]
   },
@@ -210,17 +211,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Task dependencies built on core task links: blocked/blocker badges on board cards, calendar events, and the task page, plus a cycle guard. Calendar badges require CalendarPlugin >= 1.1.0.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-07-05",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-dependency",
-    "download": "https://github.com/carmelosantana/kanboard-dependency/releases/download/v1.1.1/DependencyPlugin-1.1.1.zip",
-    "sha256": "86073bf36aad8e81a8fae44fe59df2a4d03d8b0944d1c7653d0e37c1bfa6e8ae",
+    "download": "https://github.com/carmelosantana/kanboard-dependency/releases/download/v1.2.0/DependencyPlugin-1.2.0.zip",
+    "sha256": "23f2107a5bbcab3b14e293d47cea642f7e4f06267bfa68486c103a378a8186ba",
     "screenshots": ["assets/dependency-plugin/1.webp", "assets/dependency-plugin/2.webp", "assets/dependency-plugin/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "adds blocked/blocker badges on calendar events" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme tokens for dependency badges and status pills" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme tokens for dependency badges and status pills" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents see blocked tasks" }
     ]
   },
   {
@@ -229,18 +231,19 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Automatically rolls overdue tasks forward on a daily sweep, per opt-in project: working-days and de-clump policies, skip-blocked (DependencyPlugin), audit log, per-run activity summary, and a calendar auto-moved badge. Calendar badge requires CalendarPlugin >= 1.1.0.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-07-07",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-scheduler",
-    "download": "https://github.com/carmelosantana/kanboard-scheduler/releases/download/v1.1.1/SchedulerPlugin-1.1.1.zip",
-    "sha256": "139709428258cebd2a8f22994cbd001fd0af97f15e5e5f8e83aa8e6a903976a6",
+    "download": "https://github.com/carmelosantana/kanboard-scheduler/releases/download/v1.2.0/SchedulerPlugin-1.2.0.zip",
+    "sha256": "42962a50c9ef9583bc30b5cb2f4c504fadd9e8e20fcc2dccaaa94bf94e6fed8a",
     "screenshots": ["assets/scheduler-plugin/1.webp", "assets/scheduler-plugin/2.webp", "assets/scheduler-plugin/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.1.0", "reason": "shows the auto-moved badge on calendar events" },
       { "plugin": "DependencyPlugin", "reason": "lets the scheduler skip blocked tasks" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings page follows the suite's design system" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents preview and run sweeps" }
     ]
   },
   {
@@ -657,17 +660,18 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Per-project artifacts for Kanboard: any AI agent publishes sandboxed HTML and Markdown pages on the suite's design tokens.",
-    "version": "1.3.1",
+    "version": "1.4.0",
     "added": "2026-11-25",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-broadside",
-    "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.3.1/Broadside-1.3.1.zip",
-    "sha256": "a6f7428d9cc939c3f41da3229048700cebe431eea348f27cc22aa10c5f917322",
+    "download": "https://github.com/carmelosantana/kanboard-broadside/releases/download/v1.4.0/Broadside-1.4.0.zip",
+    "sha256": "1330eefcd0f33a266e4979e2f522b871d57571bdf9298cc76c5b985800938477",
     "screenshots": ["assets/broadside/1.webp", "assets/broadside/2.webp", "assets/broadside/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme for artifact pages" },
-      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract, and attributes its AI spend for Purser" }
+      { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "rewrites non-conforming imports onto the contract, and attributes its AI spend for Purser" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents read artifacts, comments and answers, also with read-only tokens." }
     ]
   },
   {
@@ -676,17 +680,18 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Curate and bundle Markdown context for Kanboard tasks.",
-    "version": "1.2.1",
+    "version": "1.3.0",
     "added": "2026-11-28",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-primer",
-    "download": "https://github.com/carmelosantana/kanboard-primer/releases/download/v1.2.1/Primer-1.2.1.zip",
-    "sha256": "cd08a6b5907b7965b110a96bd62e7c911ceafc44f5a7535f84407f9242bfc70d",
+    "download": "https://github.com/carmelosantana/kanboard-primer/releases/download/v1.3.0/Primer-1.3.0.zip",
+    "sha256": "43b8b8e6faa9ee8b38f3dd95219ac4a65c0154e3c0b2312fcf3c024146839227",
     "screenshots": ["assets/primer/1.webp", "assets/primer/2.webp", "assets/primer/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "tokens and theme" },
-      { "plugin": "Broadside", "min_version": "1.0.0", "reason": "artifact embeds and the Markdown renderer" }
+      { "plugin": "Broadside", "min_version": "1.0.0", "reason": "artifact embeds and the Markdown renderer" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Serves context to agents, also with read-only tokens." }
     ]
   },
   {
@@ -848,16 +853,17 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "A calculator and calculation sheets for tasks and projects.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "added": "2026-12-01",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-reckoner",
-    "download": "https://github.com/carmelosantana/kanboard-reckoner/releases/download/v1.1.0/Reckoner-1.1.0.zip",
-    "sha256": "be4355bca97a4f761144a5c2a0411a2cbf0c1ff7fa9dbacfe764a1bb624aa465",
+    "download": "https://github.com/carmelosantana/kanboard-reckoner/releases/download/v1.2.0/Reckoner-1.2.0.zip",
+    "sha256": "288f489d6fd5bbf1a7f6038d845bb6b6abdd375ea1ff88a524888bf89c8b58c7",
     "screenshots": ["assets/reckoner/1.webp", "assets/reckoner/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.5.0", "reason": "floating stage, panes, action registry and phone Apps entry" }
+      { "plugin": "Harbor", "min_version": "2.5.0", "reason": "floating stage, panes, action registry and phone Apps entry" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read and write calculation sheets" }
     ]
   },
   {
@@ -865,21 +871,18 @@
     "name": "Packet",
     "category": "Integrations",
     "author": "Carmelo Santana",
-    "description": "Collect website submissions as Kanboard tasks. With McpServer 0.5, agents can validate form input and administrators can create disabled drafts.",
-    "version": "1.1.0",
+    "description": "Collect website submissions as Kanboard tasks. Agents can list and check forms, prepare drafts and switch a form off during a spam attack. A person switches forms on.",
+    "version": "1.2.0",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-packet",
     "recommends": [
-      {
-        "plugin": "Harbor",
-        "min_version": "2.5.0",
-        "reason": "Optional shared styling for Kanboard settings."
-      }
+      { "plugin": "Harbor", "min_version": "2.5.0", "reason": "Optional shared styling for Kanboard settings." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare forms and website markup. Turning a form on stays with a person." }
     ],
     "added": "2026-12-07",
-    "last_updated": "2026-12-17",
-    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.1.0/Packet-1.1.0.zip",
-    "sha256": "f4e682366f753a2783ead5b0459b41cd0c5cba23963832d4c5077594508c0cef",
+    "last_updated": "2026-12-19",
+    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.2.0/Packet-1.2.0.zip",
+    "sha256": "ed98837147d7c6c6f21280c03501e6f68ab1031bf0033570de41ae38930f79cd",
     "screenshots": ["assets/packet/1.webp", "assets/packet/1-dark.webp"]
   },
   {
