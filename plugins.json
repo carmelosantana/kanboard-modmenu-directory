@@ -569,17 +569,17 @@
     "name": "Windowsill",
     "category": "Fun",
     "author": "Carmelo Santana",
-    "description": "A per-user weather widget on the Kanboard dashboard: current conditions and a three-day forecast from Open-Meteo, with a place search and metric or US units in your profile.",
-    "version": "0.3.2",
+    "description": "A per-user weather widget on the Kanboard dashboard: current conditions, hourly and 7-day forecasts, air quality, an almanac of past years and weather art.",
+    "version": "0.4.0",
     "added": "2026-11-23",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-windowsill",
-    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.3.2/Windowsill-0.3.2.zip",
-    "sha256": "7eb3c90f0229ac17fb5b75f02dfb1f79a25c55f313a05b23921e8146e92e7914",
+    "download": "https://github.com/carmelosantana/kanboard-windowsill/releases/download/v0.4.0/Windowsill-0.4.0.zip",
+    "sha256": "5303a931b3abb401a79d01ef945294eaf7dd7d5e6bf2812ac8920008401ea7b9",
     "screenshots": ["assets/windowsill/1.webp", "assets/windowsill/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Themes the dashboard weather widget" }
+      { "plugin": "Harbor", "min_version": "2.8.0", "reason": "Themes the dashboard weather card: tokens, progress slots and the glass surfaces" }
     ]
   },
   {
