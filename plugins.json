@@ -19,16 +19,17 @@
     "name": "ModMenu",
     "category": "Administration",
     "author": "Carmelo Santana",
-    "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback).",
-    "version": "1.11.2",
+    "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback). Agents can ask for installs and updates through McpServer; an administrator approves each request.",
+    "version": "1.12.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.11.2/ModMenu-1.11.2.zip",
-    "sha256": "06d2dd70f455ebeca0c5cfacac4907c6b13f7b513142155045246d6603030184",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.12.0/ModMenu-1.12.0.zip",
+    "sha256": "a9fa2bcdab657b1c696f31dd9b6f195041f40f8cfef22a610517d6beeff3a203",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents browse plugins and request installs over MCP" }
     ],
     "screenshots": ["assets/mod-menu/1.webp", "assets/mod-menu/2.webp", "assets/mod-menu/1-dark.webp"]
   },
@@ -113,15 +114,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Bulk-delete multiple projects in one action.",
-    "version": "1.2.1",
+    "version": "1.3.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-bulk-project-delete",
-    "download": "https://github.com/carmelosantana/kanboard-bulk-project-delete/releases/download/v1.2.1/BulkProjectDelete-1.2.1.zip",
-    "sha256": "88ff06af414b1032d33aea10b55b9d4a456eee12a08017bd190c388293383f65",
+    "download": "https://github.com/carmelosantana/kanboard-bulk-project-delete/releases/download/v1.3.0/BulkProjectDelete-1.3.0.zip",
+    "sha256": "60ee0e242f49cc4491a758ce54223fc29909032b001f6a28c2327b739eb81613",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies theme tokens and typed confirmation styles to the bulk delete interface." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies theme tokens and typed confirmation styles to the bulk delete interface." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Offers the deletion preview to agents as an MCP tool." }
     ],
     "screenshots": ["assets/bulk-project-delete/1.webp", "assets/bulk-project-delete/2.webp", "assets/bulk-project-delete/1-dark.webp"]
   },
@@ -131,15 +133,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Bulk-copy project features (actions, tags, columns, categories, swimlanes) from a source project to many target projects, with add-missing and replace modes and a read-only diff preview.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-feature-sync",
-    "download": "https://github.com/carmelosantana/kanboard-feature-sync/releases/download/v1.1.1/FeatureSync-1.1.1.zip",
-    "sha256": "a302d4143e3a1fe8cb3b3bcfcab4fe38c2ac6917aae48c78e6fa2ed0da513be9",
+    "download": "https://github.com/carmelosantana/kanboard-feature-sync/releases/download/v1.2.0/FeatureSync-1.2.0.zip",
+    "sha256": "94725a97533328239c3cb2725dff34cbfb11e512a7ce3952f952c297de739535",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the Feature Sync wizard." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the Feature Sync wizard." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Offers the preview and copy to agents as MCP tools." }
     ],
     "screenshots": ["assets/feature-sync/1.webp", "assets/feature-sync/2.webp", "assets/feature-sync/1-dark.webp"]
   },
@@ -149,16 +152,17 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Universal multi-provider AI backend (built on php-agents): configure named provider profiles (Anthropic, OpenAI, Grok, Gemini, Mistral, Ollama), pick a default, and switch on the fly. Exposes a shared PHP API other plugins consume, including model context-window discovery and token estimation (ModelCatalog), and shared AI limits (a per-person hourly quota and a longest-request cap) every consuming plugin checks before each request, and model routing: a profile per plugin, feature and project, with one shared picker, and a streaming API (AiStream) with guarded, quota-checked attempts for text and structured output.",
-    "version": "1.10.3",
+    "version": "1.11.0",
     "added": "2026-07-10",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-ai-connector",
-    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.10.3/AiConnector-1.10.3.zip",
-    "sha256": "031380044585ac70a602ecb660d37a5600c80e47836848982c7955278a2fd72e",
+    "download": "https://github.com/carmelosantana/kanboard-ai-connector/releases/download/v1.11.0/AiConnector-1.11.0.zip",
+    "sha256": "6cd018dcf750de1d6661c87174d01570bf7ebd9a33492823a3070da79a0bb98e",
     "screenshots": ["assets/ai-connector/1.webp", "assets/ai-connector/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the AI settings page with the settings kit" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the AI settings page with the settings kit" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents set up and check AI profiles" }
     ]
   },
   {
@@ -264,17 +268,18 @@
     "category": "Time tracking",
     "author": "Carmelo Santana",
     "description": "Give a task one planned start+end time block — distinct from its due date — shown on the task page and board card, and contributed to CalendarPlugin's week/day time-grid views.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-07-11",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-time-block",
-    "download": "https://github.com/carmelosantana/kanboard-time-block/releases/download/v1.1.1/TimeBlock-1.1.1.zip",
-    "sha256": "635b6758feec1cc1e081d02c0da439418237de9498524167b6c6a8b21b8048d3",
+    "download": "https://github.com/carmelosantana/kanboard-time-block/releases/download/v1.2.0/TimeBlock-1.2.0.zip",
+    "sha256": "b69331f84d3e6d29dd7d5e3075273489e679703a765406f6bb95f77d4173ac0b",
     "screenshots": ["assets/time-block/1.webp", "assets/time-block/2.webp", "assets/time-block/1-dark.webp"],
     "recommends": [
       { "plugin": "CalendarPlugin", "min_version": "1.2.0", "reason": "renders time blocks on the calendar week/day views" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "provides theme tokens for the task panel and board badge" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "provides theme tokens for the task panel and board badge" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read and plan time blocks" }
     ]
   },
   {
@@ -283,18 +288,19 @@
     "category": "Time tracking",
     "author": "Carmelo Santana",
     "description": "Consultant hours reporting plus progress: subtask and time meters on board cards, project and milestone progress, and XP with levels. Pick a project and date range, choose breakdowns, optionally add an AI summary, copy as Markdown or export CSV.",
-    "version": "1.11.0",
+    "version": "1.12.0",
     "added": "2026-08-22",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-time-report",
-    "download": "https://github.com/carmelosantana/kanboard-time-report/releases/download/v1.11.0/TimeReport-1.11.0.zip",
-    "sha256": "2979dccc3987650c7510ad605cb6a1ee7bcb4cc5590768881fe86ddbe8af9ea5",
+    "download": "https://github.com/carmelosantana/kanboard-time-report/releases/download/v1.12.0/TimeReport-1.12.0.zip",
+    "sha256": "30d91c0eff65aeb4aa8b54753ed38fdd8129adcd6e36c8f822b88c1e556fe235",
     "screenshots": ["assets/time-report/1.webp", "assets/time-report/2.webp", "assets/time-report/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "adds an AI narrative summary of the completed work (the report works fully without it), and attributes its AI spend for Purser" },
-      { "plugin": "Agents", "min_version": "0.3.0", "reason": "adds party XP totals: an owner's level includes their agents' work (progress works fully without it)" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "styles TimeReport's integration settings and provides theme colors for reports and progress meters" }
+      { "plugin": "Agents", "min_version": "0.3.0", "reason": "adds party XP totals: an owner's level includes their agents' work (progress works fully without it), and lets reports leave agents out" },
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "styles TimeReport's integration settings and provides theme colors for reports and progress meters" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read time reports" }
     ]
   },
   {
@@ -303,20 +309,21 @@
     "category": "Time tracking",
     "author": "Carmelo Santana",
     "description": "Generate polished PDF invoices from your TimeReport hours: pick a project and date range, roll up line items by task, day or week, set rate and tax, and track invoices through draft, issued and paid with stable per-year numbering. Per-project rates, client details and payment terms, an invoice page with inline PDF, and live totals as you draft.",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "added": "2026-08-23",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-time-invoice",
-    "download": "https://github.com/carmelosantana/kanboard-time-invoice/releases/download/v1.6.0/TimeInvoice-1.6.0.zip",
-    "sha256": "a10c2b5a01092c9afa7aff2ee30cd1baa74b66b2503ea286dc5cdacde65a4cfc",
+    "download": "https://github.com/carmelosantana/kanboard-time-invoice/releases/download/v1.7.0/TimeInvoice-1.7.0.zip",
+    "sha256": "243dcf4877b207b6b0f1fb1848f4918827c6c83a872d6e2e2d3a50d9e16afa4d",
     "screenshots": ["assets/time-invoice/1.webp", "assets/time-invoice/1-dark.webp"],
     "requires": [
       { "plugin": "TimeReport", "min_version": "1.4.0", "reason": "supplies the deduped, correctly-attributed hours aggregate (report()) and breakdown[].task_ids used for invoice line items and AI cover-note context" }
     ],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "optional AI cover-note generation via ProviderRegistry (structured output, model routing), ModelCatalog (context-window sizing) and AiQuota (the shared AI limits); the feature is hidden when absent or older than 1.4.0, and attributes its AI spend for Purser" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the invoice settings page with the settings kit" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "lays out the invoice settings page with the settings kit" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents list invoices and prepare drafts" }
     ]
   },
   {
@@ -325,15 +332,16 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Provision API-only agent users that drive Kanboard via MCP, and see their work in progress: ranked WIP flags, one-click fixes, and the getWipFlags/applyWipFix API.",
-    "version": "0.11.0",
+    "version": "0.12.0",
     "added": "2026-10-06",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-agents",
-    "download": "https://github.com/carmelosantana/kanboard-agents/releases/download/v0.11.0/Agents-0.11.0.zip",
-    "sha256": "bbfecdd5d4b8c5905e499b80f0a3e6781a8dc9e3133fa282bb78444daed7e54b",
+    "download": "https://github.com/carmelosantana/kanboard-agents/releases/download/v0.12.0/Agents-0.12.0.zip",
+    "sha256": "69a363048fa7a7690523f4c85ee1e0907c3500f26a275eac8d69a45d6080496a",
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies the suite theme to Kanboard pages that display Agents." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Applies the suite theme to Kanboard pages that display Agents." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Serves the agent roster and work in progress tools, and stores each agent's MCP tokens." }
     ],
     "screenshots": ["assets/agents/1.webp", "assets/agents/2.webp", "assets/agents/1-dark.webp"]
   },
@@ -359,17 +367,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "See which project members are online, away or offline — with agent users badged as bots. Privacy-first: opt-out per user, admin off switch, no activity history.",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "added": "2026-10-08",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-presence",
-    "download": "https://github.com/carmelosantana/kanboard-presence/releases/download/v1.3.0/Presence-1.3.0.zip",
-    "sha256": "0106e9ab0e81779e1d54fdc71702b2705c028a6e68fded472a834553de7fd490",
+    "download": "https://github.com/carmelosantana/kanboard-presence/releases/download/v1.4.0/Presence-1.4.0.zip",
+    "sha256": "488c40cd122552994c4b0f7507b09a3adcc435557be942848bd197b69c9a97f7",
     "screenshots": ["assets/presence/1.webp", "assets/presence/1-dark.webp"],
     "recommends": [
       { "plugin": "Agents", "min_version": "0.3.2", "reason": "badges agent users as bots and lights them on their JSON-RPC calls" },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme colours for avatar status dots and bot badges" }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "theme colours for avatar status dots and bot badges" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents see who is online in a project" }
     ]
   },
   {
@@ -418,17 +427,18 @@
     "category": "Reporting",
     "author": "Carmelo Santana",
     "description": "A GitHub-style activity heatmap for you, your agents and your projects, coloured by person, type or project. Respects project permissions; managers see their project's members.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "added": "2026-11-18",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-pulse",
-    "download": "https://github.com/carmelosantana/kanboard-pulse/releases/download/v1.2.0/Pulse-1.2.0.zip",
-    "sha256": "994b224aae41060216593fb169316031940fda7879b75d1aeb33cb2489d3104b",
+    "download": "https://github.com/carmelosantana/kanboard-pulse/releases/download/v1.3.0/Pulse-1.3.0.zip",
+    "sha256": "92d2c819679ad5d2e34a12fb44213e7edfabddfc03dcafbabf060f16803182d7",
     "screenshots": ["assets/pulse/1.webp", "assets/pulse/2.webp", "assets/pulse/1-dark.webp"],
     "recommends": [
-      { "plugin": "Agents", "min_version": "0.4.1", "reason": "shows your agents' graphs next to yours" },
+      { "plugin": "Agents", "min_version": "0.4.1", "reason": "shows your agents' graphs next to yours and lets activity reports leave agents out" },
       { "plugin": "Harbor", "min_version": "2.4.0", "reason": "themes the heatmap and legend with chart colours" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read activity data" },
       { "plugin": "TimeReport", "min_version": "1.7.1", "reason": "counts manually entered time as time logged" }
     ]
   },
@@ -569,24 +579,21 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Watch GitHub lockfiles for vulnerable dependencies and malware, and track findings in Kanboard.",
-    "version": "1.1.3",
+    "version": "1.2.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-gumshoe",
-    "download": "https://github.com/carmelosantana/kanboard-gumshoe/releases/download/v1.1.3/Gumshoe-1.1.3.zip",
-    "sha256": "e978e314b7db3b047ad802b371bd86263d7bff8793e59969e245701f637c4694",
+    "download": "https://github.com/carmelosantana/kanboard-gumshoe/releases/download/v1.2.0/Gumshoe-1.2.0.zip",
+    "sha256": "43f00b5a34ed2fc1d5abac5a3c1fd677debfa56b98c1f9dad1e16bc3deec011a",
     "screenshots": ["assets/gumshoe/1.webp", "assets/gumshoe/1-dark.webp"],
     "requires": [
-      {
-        "plugin": "Vault",
-        "min_version": "1.1.0",
-        "reason": "Holds GitHub tokens with Server sharing enabled. Gumshoe stores only Vault references."
-      }
+      { "plugin": "Vault", "min_version": "1.1.0", "reason": "Holds GitHub tokens with Server sharing enabled. Gumshoe stores only Vault references." }
     ],
     "recommends": [
       { "plugin": "Foreman", "reason": "Runs Gumshoe scans on a schedule." },
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Suite design system the Gumshoe pages are styled with; core styles are used without it." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Suite design system the Gumshoe pages are styled with; core styles are used without it." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents read findings, start scans and choose watched repos." }
     ]
   },
   {
@@ -631,16 +638,17 @@
     "category": "Fun",
     "author": "Carmelo Santana",
     "description": "Make a single-sheet, eight-page zine and print it at home.",
-    "version": "0.3.1",
+    "version": "0.4.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-hotdog-press",
-    "download": "https://github.com/carmelosantana/kanboard-hotdog-press/releases/download/v0.3.1/HotDogPress-0.3.1.zip",
-    "sha256": "7533210cb5fed56257c60e05a400c57b295431973d9e7f528493ee05d92aeb2c",
+    "download": "https://github.com/carmelosantana/kanboard-hotdog-press/releases/download/v0.4.0/HotDogPress-0.4.0.zip",
+    "sha256": "1ce145ac6ef7c02d164a43454b53d30fc47e13fbb5a4ee57bfe20c37c92d15e5",
     "screenshots": ["assets/hot-dog-press/1.webp", "assets/hot-dog-press/2.webp", "assets/hot-dog-press/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the zine editor and lists." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Theme tokens for the zine editor and lists." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents write zine pages and check them for print." }
     ]
   },
   {
@@ -769,17 +777,18 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "An admin ledger of the AI calls Kanboard makes: tokens, versioned rates, cost and soft monthly budgets.",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "added": "2026-11-30",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-purser",
-    "download": "https://github.com/carmelosantana/kanboard-purser/releases/download/v1.0.1/Purser-1.0.1.zip",
-    "sha256": "a7059dafe9bc90209db2a5107ee01fd19d60006c0b5eeb0ea3db47683e12948f",
+    "download": "https://github.com/carmelosantana/kanboard-purser/releases/download/v1.1.0/Purser-1.1.0.zip",
+    "sha256": "821ec45a0f037d59148f2a67063c31e8311f6f4db591031b4ff802d9ec9254c9",
     "screenshots": ["assets/purser/1.webp", "assets/purser/1-dark.webp"],
     "recommends": [
       { "plugin": "AiConnector", "min_version": "1.7.0", "reason": "records Kanboard's own AI calls" },
-      { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for the Purser pages" }
+      { "plugin": "Harbor", "min_version": "2.0.0", "reason": "tokens and theme for the Purser pages" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read AI spending and set budgets" }
     ]
   },
   {
@@ -1095,5 +1104,25 @@
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
       { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find plants in the command palette" }
     ]
+  },
+  {
+    "title": "Footfall",
+    "name": "Footfall",
+    "category": "Reporting",
+    "author": "Carmelo Santana",
+    "description": "Cookieless website analytics for each project: one script tag, then visitors, page views, sources, countries and events on a project page. Stores no IP address or cookie. Agents can set up sites and read the numbers through McpServer.",
+    "version": "1.0.0",
+    "added": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.6.0", "reason": "charts kit and settings layout" },
+      { "plugin": "Foreman", "min_version": "1.0.0", "reason": "runs rollups, pruning and the daily country database check on schedule" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents set up sites and read analytics" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-footfall",
+    "download": "https://github.com/carmelosantana/kanboard-footfall/releases/download/v1.0.0/Footfall-1.0.0.zip",
+    "sha256": "2928abcf7a65ba1f97aaf17f033784c8c277bfdf23c7399df9142435da561a42",
+    "screenshots": ["assets/footfall/1.webp", "assets/footfall/1-dark.webp"]
   }
 ]
