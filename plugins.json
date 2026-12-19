@@ -605,16 +605,17 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Foreman is one small plugin that runs every suite job from one crontab line.",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-foreman",
-    "download": "https://github.com/carmelosantana/kanboard-foreman/releases/download/v1.1.1/Foreman-1.1.1.zip",
-    "sha256": "867a7f9e1bef6b93adeb2430b4cc176c663a80c992f2726ef7869627c40372b1",
+    "download": "https://github.com/carmelosantana/kanboard-foreman/releases/download/v1.2.0/Foreman-1.2.0.zip",
+    "sha256": "121455c0893dce2504f5cc9e500c64b2b5f863e71a5b5bf6eb7f776892d24db2",
     "screenshots": ["assets/foreman/1.webp", "assets/foreman/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Provides shared styles for the Jobs page." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Provides shared styles for the Jobs page." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets admin agents check jobs and ask for a run." }
     ]
   },
   {
@@ -891,16 +892,17 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Encrypted backup and restore of the Kanboard database and attachments, and moves between SQLite, MySQL/MariaDB and Postgres.",
-    "version": "0.3.5",
+    "version": "0.4.0",
     "added": "2026-12-09",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-lifeboat",
-    "download": "https://github.com/carmelosantana/kanboard-lifeboat/releases/download/v0.3.5/Lifeboat-0.3.5.zip",
-    "sha256": "08a226ef280c5aafd173010235007b34fea572328caaeb537a031dd1f293fb97",
+    "download": "https://github.com/carmelosantana/kanboard-lifeboat/releases/download/v0.4.0/Lifeboat-0.4.0.zip",
+    "sha256": "cba056398bcbf437e496a98879193e49fdd0fc1d6df9c14597da52d9bd4f6195",
     "screenshots": ["assets/lifeboat/1.webp", "assets/lifeboat/1-dark.webp"],
     "recommends": [
-      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Lifeboat admin tools with the settings kit and theme tokens." }
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Styles the Lifeboat admin tools with the settings kit and theme tokens." },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents create and check backups. Restoring stays with a person." }
     ]
   },
   {
@@ -924,17 +926,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Track private routines and weekly progress with one-tap check-ins.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-cadence",
-    "download": "https://github.com/carmelosantana/kanboard-cadence/releases/download/v0.1.0/Cadence-0.1.0.zip",
-    "sha256": "983ad44044c52757e1b09ff1db0161975ba1af54c91d7861572c08ad2ad9487b",
+    "download": "https://github.com/carmelosantana/kanboard-cadence/releases/download/v0.2.0/Cadence-0.2.0.zip",
+    "sha256": "cef307bf677afafbc51fe0d329e8066bc3e3e184f985a90ab106b3daa17f6ff2",
     "screenshots": ["assets/cadence/1.webp", "assets/cadence/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "Theme and layout tokens" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Open Cadence from the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Open Cadence from the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents read and check in your routines" }
     ]
   },
   {
@@ -943,17 +946,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Plan meals, cook from shared recipes and shop from a weekly Kanboard task.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-larder",
-    "download": "https://github.com/carmelosantana/kanboard-larder/releases/download/v0.1.0/Larder-0.1.0.zip",
-    "sha256": "07e84dd7b180929dc5fb5262af4ec91a0f2201451b24ecb2efdb3d1268af00c7",
+    "download": "https://github.com/carmelosantana/kanboard-larder/releases/download/v0.2.0/Larder-0.2.0.zip",
+    "sha256": "e02195442e2ba50342d2bf2da70051e67be874ccad0a73b71a150f19b6362381",
     "screenshots": ["assets/larder/1.webp", "assets/larder/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "Project app launcher and shared palette" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Command palette navigation" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Command palette navigation" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents plan meals and build the shopping list" }
     ]
   },
   {
@@ -962,17 +966,18 @@
     "category": "Planning",
     "author": "Carmelo Santana",
     "description": "Track household belongings, warranties, receipts and repairs by room.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-locker",
-    "download": "https://github.com/carmelosantana/kanboard-locker/releases/download/v0.1.0/Locker-0.1.0.zip",
-    "sha256": "b231dc8830b755ba644554c1ce363fd87aee09ad4c3e209c214fc730daf0b95f",
+    "download": "https://github.com/carmelosantana/kanboard-locker/releases/download/v0.2.0/Locker-0.2.0.zip",
+    "sha256": "bee43d22c5add2a72277c0a9478a63076b680ea14776c7c784f108c6b2ce06bb",
     "screenshots": ["assets/locker/1.webp", "assets/locker/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Locker from the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Locker from the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents look up belongings and start repairs" }
     ]
   },
   {
@@ -981,17 +986,18 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "Keep a private address book, log conversations and see who is due for a call.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "added": "2026-12-13",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-kin",
-    "download": "https://github.com/carmelosantana/kanboard-kin/releases/download/v0.1.0/Kin-0.1.0.zip",
-    "sha256": "a846a6c6e894af20d7701b74785904ac89b15201fc59f665a74ae50f9728ebaa",
+    "download": "https://github.com/carmelosantana/kanboard-kin/releases/download/v0.2.0/Kin-0.2.0.zip",
+    "sha256": "71f5fa045001e9e5dd8714656928f8123e94546937334a0fedd53bd17f7e7623",
     "screenshots": ["assets/kin/1.webp", "assets/kin/1-dark.webp"],
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.8.0", "reason": "App launcher and theme" },
-      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Kin in the command palette" }
+      { "plugin": "Switchboard", "min_version": "1.4.0", "reason": "Find Kin in the command palette" },
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents look up and log your own contacts" }
     ]
   },
   {
