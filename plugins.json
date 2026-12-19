@@ -56,13 +56,13 @@
     "category": "Appearance",
     "author": "Carmelo Santana",
     "description": "Modern Kanboard theme inspired by shadcn/ui design principles with light/dark mode toggle and system preference detection.",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "added": "2026-07-03",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-19",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-shadcn-theme",
-    "download": "https://github.com/carmelosantana/kanboard-shadcn-theme/releases/download/v1.3.0/ShadcnTheme-1.3.0.zip",
-    "sha256": "6a6bc93e2e04818a8a1cf50f55b955647f12f702f81856af4afab26ba85859ee",
+    "download": "https://github.com/carmelosantana/kanboard-shadcn-theme/releases/download/v1.3.1/ShadcnTheme-1.3.1.zip",
+    "sha256": "99f714b89a4b50eeda818b24bb324f6ead399b74a0431c918ace45b54bc4f0f4",
     "screenshots": ["assets/shadcn-theme/1.webp", "assets/shadcn-theme/2.webp", "assets/shadcn-theme/3.webp", "assets/shadcn-theme/1-dark.webp"],
     "recommends": [
       { "plugin": "Steward", "min_version": "1.0.0", "reason": "site logo, favicon and name" }
