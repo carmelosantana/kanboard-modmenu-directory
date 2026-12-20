@@ -1145,5 +1145,23 @@
     "download": "https://github.com/carmelosantana/kanboard-footfall/releases/download/v1.0.0/Footfall-1.0.0.zip",
     "sha256": "2928abcf7a65ba1f97aaf17f033784c8c277bfdf23c7399df9142435da561a42",
     "screenshots": ["assets/footfall/1.webp", "assets/footfall/1-dark.webp"]
+  },
+  {
+    "title": "Veil",
+    "name": "Veil",
+    "category": "Collaboration",
+    "author": "Carmelo Santana",
+    "description": "Privacy mode for screen-sharing: masks names, contacts and chosen words, and hides projects you pick, for you only. Switch it from the user menu; pick blocks, ascii, first letter, blur or pixelate.",
+    "version": "1.0.0",
+    "added": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.9.0", "reason": "Privacy on/off row in the user menu" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-veil",
+    "download": "https://github.com/carmelosantana/kanboard-veil/releases/download/v1.0.0/Veil-1.0.0.zip",
+    "sha256": "d5745e9d1bd740723fff2eba30c6e31f34add389162bd954f26d169d29cefb09",
+    "screenshots": ["assets/veil/1.webp", "assets/veil/2.webp", "assets/veil/1-dark.webp"]
   }
 ]
