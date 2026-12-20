@@ -20,13 +20,13 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback). Agents can ask for installs and updates through McpServer; an administrator approves each request.",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.12.0/ModMenu-1.12.0.zip",
-    "sha256": "a9fa2bcdab657b1c696f31dd9b6f195041f40f8cfef22a610517d6beeff3a203",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.13.0/ModMenu-1.13.0.zip",
+    "sha256": "db2a304cdfb3bf1b127ea6739cab92ca2067770be765622235c93a45ae749a9f",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" },
       { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents browse plugins and request installs over MCP" }
