@@ -878,18 +878,18 @@
     "name": "Packet",
     "category": "Integrations",
     "author": "Carmelo Santana",
-    "description": "Collect website submissions as Kanboard tasks. Agents can list and check forms, prepare drafts and switch a form off during a spam attack. A person switches forms on.",
-    "version": "1.2.0",
+    "description": "Accept website forms and Resend email submissions as Kanboard tasks. Project managers can prepare drafts, configure Resend intakes, and confirm activation over MCP or JSON-RPC.",
+    "version": "1.3.0",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-packet",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "Optional shared styling for Kanboard settings." },
-      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare forms and website markup. Turning a form on stays with a person." }
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare website drafts and configure Resend intakes." }
     ],
     "added": "2026-12-07",
-    "last_updated": "2026-12-19",
-    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.2.0/Packet-1.2.0.zip",
-    "sha256": "ed98837147d7c6c6f21280c03501e6f68ab1031bf0033570de41ae38930f79cd",
+    "last_updated": "2026-12-20",
+    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.3.0/Packet-1.3.0.zip",
+    "sha256": "2a0803c495da25e93e922e64d8f18073789f4d60079600db1414a1e9e7e77c03",
     "screenshots": ["assets/packet/1.webp", "assets/packet/1-dark.webp"]
   },
   {
