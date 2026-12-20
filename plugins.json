@@ -20,13 +20,13 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "A standalone plugin manager: browse, install, upload, enable/disable, update, and uninstall Kanboard plugins, with a dependency system. Updates itself with one click (verified, staged swap with rollback). Agents can ask for installs and updates through McpServer; an administrator approves each request.",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "added": "2026-07-03",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.12.0/ModMenu-1.12.0.zip",
-    "sha256": "a9fa2bcdab657b1c696f31dd9b6f195041f40f8cfef22a610517d6beeff3a203",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu/releases/download/v1.13.0/ModMenu-1.13.0.zip",
+    "sha256": "db2a304cdfb3bf1b127ea6739cab92ca2067770be765622235c93a45ae749a9f",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.3.0", "reason": "Settings layouts and status colors" },
       { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents browse plugins and request installs over MCP" }
@@ -878,18 +878,18 @@
     "name": "Packet",
     "category": "Integrations",
     "author": "Carmelo Santana",
-    "description": "Collect website submissions as Kanboard tasks. Agents can list and check forms, prepare drafts and switch a form off during a spam attack. A person switches forms on.",
-    "version": "1.2.0",
+    "description": "Accept website forms and Resend email submissions as Kanboard tasks. Project managers can prepare drafts, configure Resend intakes, and confirm activation over MCP or JSON-RPC.",
+    "version": "1.3.0",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-packet",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.5.0", "reason": "Optional shared styling for Kanboard settings." },
-      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare forms and website markup. Turning a form on stays with a person." }
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare website drafts and configure Resend intakes." }
     ],
     "added": "2026-12-07",
-    "last_updated": "2026-12-19",
-    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.2.0/Packet-1.2.0.zip",
-    "sha256": "ed98837147d7c6c6f21280c03501e6f68ab1031bf0033570de41ae38930f79cd",
+    "last_updated": "2026-12-20",
+    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.3.0/Packet-1.3.0.zip",
+    "sha256": "2a0803c495da25e93e922e64d8f18073789f4d60079600db1414a1e9e7e77c03",
     "screenshots": ["assets/packet/1.webp", "assets/packet/1-dark.webp"]
   },
   {
