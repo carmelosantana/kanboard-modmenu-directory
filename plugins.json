@@ -1163,5 +1163,22 @@
     "download": "https://github.com/carmelosantana/kanboard-veil/releases/download/v1.0.0/Veil-1.0.0.zip",
     "sha256": "d5745e9d1bd740723fff2eba30c6e31f34add389162bd954f26d169d29cefb09",
     "screenshots": ["assets/veil/1.webp", "assets/veil/2.webp", "assets/veil/1-dark.webp"]
+  },
+  {
+    "title": "ModMenu Registry",
+    "name": "ModMenuRegistry",
+    "category": "Administration",
+    "author": "Carmelo Santana",
+    "description": "Host your own plugin repository for ModMenu: public, team, client and paid collections with stable and dev channels. Email sign-in, revocable site tokens, site limits and grants decide who installs what. Payments are optional; a private team beta needs no merchant account.",
+    "version": "0.1.0",
+    "added": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "recommends": [
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Optional operator tools" }
+    ],
+    "compatible_version": ">=1.2.49",
+    "homepage": "https://github.com/carmelosantana/kanboard-modmenu-registry",
+    "download": "https://github.com/carmelosantana/kanboard-modmenu-registry/releases/download/v0.1.0/ModMenuRegistry-0.1.0.zip",
+    "sha256": "b7aae699500bcac4c9ada5f2dabfacb01f3bb38e368753c55f219268b8b73698"
   }
 ]
