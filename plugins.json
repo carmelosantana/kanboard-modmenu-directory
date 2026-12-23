@@ -1257,5 +1257,41 @@
     "download": "https://github.com/carmelosantana/kanboard-lull/releases/download/v0.1.0/Lull-0.1.0.zip",
     "sha256": "cc4cbe78ea91f3fa5f78ddd5c4728b56a0a9c7c2d4462dde42e1d79f1dba8b3c",
     "screenshots": ["assets/lull/1.webp", "assets/lull/2.webp", "assets/lull/2-dark.webp"]
+  },
+  {
+    "title": "Lull Aquarium",
+    "name": "LullAquarium",
+    "category": "Fun",
+    "author": "Carmelo Santana",
+    "description": "Five fish-tank screensavers for Lull, each built by a different AI model from the same brief: schooling fish, caustics and light rays, all drawn live. A card shows which model made each one.",
+    "version": "0.1.0",
+    "added": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "requires": [
+      { "plugin": "Lull", "min_version": "0.1.0", "reason": "screensaver shell, overlay and the shared three.js" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-lull-aquarium",
+    "download": "https://github.com/carmelosantana/kanboard-lull-aquarium/releases/download/v0.1.0/LullAquarium-0.1.0.zip",
+    "sha256": "35d46aee5f753005cbdb08a5f501a072632de7129754bd37df0a5376cc553c28",
+    "screenshots": ["assets/lull-aquarium/1.webp", "assets/lull-aquarium/2.webp", "assets/lull-aquarium/3.webp"]
+  },
+  {
+    "title": "Lull Galaxy",
+    "name": "LullGalaxy",
+    "category": "Fun",
+    "author": "Carmelo Santana",
+    "description": "Five spiral-galaxy screensavers for Lull, each built by a different AI model from the same brief: slowly turning stars, dust lanes and nebulae, all drawn live. A card shows which model made each one.",
+    "version": "0.1.0",
+    "added": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "requires": [
+      { "plugin": "Lull", "min_version": "0.1.0", "reason": "screensaver shell, overlay and the shared three.js" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-lull-galaxy",
+    "download": "https://github.com/carmelosantana/kanboard-lull-galaxy/releases/download/v0.1.0/LullGalaxy-0.1.0.zip",
+    "sha256": "d01516cea373627963feb73aca04a1e9126d174da6d73e4bf77cc5f0ac96293c",
+    "screenshots": ["assets/lull-galaxy/1.webp", "assets/lull-galaxy/2.webp", "assets/lull-galaxy/3.webp"]
   }
 ]
