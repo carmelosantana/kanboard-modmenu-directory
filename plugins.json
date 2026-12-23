@@ -1239,5 +1239,23 @@
     "download": "https://github.com/carmelosantana/kanboard-lookout/releases/download/v1.0.0/Lookout-1.0.0.zip",
     "sha256": "6bd864d98ceccda288bf0de118273c7db6b71d0af8ea94205d04c48c44d9cd43",
     "screenshots": ["assets/lookout/1.webp", "assets/lookout/1-dark.webp", "assets/lookout/2.webp"]
+  },
+  {
+    "title": "Lull",
+    "name": "Lull",
+    "category": "Fun",
+    "author": "Carmelo Santana",
+    "description": "A screensaver for Kanboard: after some idle time it covers the page until the next key, click or touch. Pick one saver, rotate a theme or play your favorites. Add Lull Aquarium and Lull Galaxy for more.",
+    "version": "0.1.0",
+    "added": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.3.0", "reason": "settings kit styling for the Lull user and admin pages" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-lull",
+    "download": "https://github.com/carmelosantana/kanboard-lull/releases/download/v0.1.0/Lull-0.1.0.zip",
+    "sha256": "cc4cbe78ea91f3fa5f78ddd5c4728b56a0a9c7c2d4462dde42e1d79f1dba8b3c",
+    "screenshots": ["assets/lull/1.webp", "assets/lull/2.webp", "assets/lull/2-dark.webp"]
   }
 ]
