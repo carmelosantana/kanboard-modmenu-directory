@@ -76,13 +76,13 @@
     "category": "Appearance",
     "author": "Carmelo Santana",
     "description": "The suite's flagship theme and UI kit, succeeding Shadcn Theme: Newburgh and Shadcn presets in light and dark, no flash on load, a floating sign-in page and a subtask status menu.",
-    "version": "2.10.0",
+    "version": "2.11.0",
     "added": "2026-11-24",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-27",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-harbor",
-    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.10.0/Harbor-2.10.0.zip",
-    "sha256": "527eb031279459b345657c11677b6f491dc8a4aff0b2eb72c97aa084df5195c8",
+    "download": "https://github.com/carmelosantana/kanboard-harbor/releases/download/v2.11.0/Harbor-2.11.0.zip",
+    "sha256": "c7c70ce0b721c9f5890120917b84f28abcc8c53fd0f16526f1de65689a98fbc2",
     "screenshots": ["assets/harbor/1.webp", "assets/harbor/2.webp", "assets/harbor/1-dark.webp"],
     "recommends": [
       { "plugin": "Steward", "min_version": "1.2.0", "reason": "layout wrappers stack (Harbor D7)" }
