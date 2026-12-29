@@ -1295,5 +1295,24 @@
     "download": "https://github.com/carmelosantana/kanboard-lull-galaxy/releases/download/v0.1.0/LullGalaxy-0.1.0.zip",
     "sha256": "d01516cea373627963feb73aca04a1e9126d174da6d73e4bf77cc5f0ac96293c",
     "screenshots": ["assets/lull-galaxy/1.webp", "assets/lull-galaxy/2.webp", "assets/lull-galaxy/3.webp"]
+  },
+  {
+    "title": "Loft",
+    "name": "Loft",
+    "category": "Collaboration",
+    "author": "Carmelo Santana",
+    "description": "Draw and edit designs inside a project, open Figma .fig files, and pin exact versions to tasks.",
+    "version": "0.1.0",
+    "added": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "recommends": [
+      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "lets agents read and edit designs" },
+      { "plugin": "Foreman", "min_version": "1.2.1", "reason": "finishes imports and exports by itself and cleans up old files" },
+      { "plugin": "Vault", "min_version": "1.3.0", "reason": "keeps the secret of Loft's worker" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-loft",
+    "download": "https://github.com/carmelosantana/kanboard-loft/releases/download/v0.1.0/Loft-0.1.0.zip",
+    "sha256": "e7c04b92c2cf028184a6bffe8e09b7228e98f07e53058e0929feacbec5581f37"
   }
 ]
