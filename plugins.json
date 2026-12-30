@@ -1340,5 +1340,25 @@
     "download": "https://github.com/carmelosantana/kanboard-porch/releases/download/v0.1.0/Porch-0.1.0.zip",
     "sha256": "6bc91abcf1ea3e808bce0148b2b63b93200544a1b1708f46eb1496337f4ce3e2",
     "screenshots": ["assets/porch/1.webp", "assets/porch/1-dark.webp"]
+  },
+  {
+    "title": "Quartermaster",
+    "name": "Quartermaster",
+    "category": "AI",
+    "author": "Carmelo Santana",
+    "description": "Keeps agent skills on your Kanboard, with versions, releases and consent, and keeps every computer in step with them.",
+    "version": "0.1.0",
+    "added": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "recommends": [
+      { "plugin": "Harbor", "min_version": "2.6.0", "reason": "launcher entry and the suite's colours" },
+      { "plugin": "Foreman", "min_version": "1.0.0", "reason": "looks for new commits in GitHub sources every hour" },
+      { "plugin": "McpServer", "min_version": "0.8.0", "reason": "lets agents read and change skills" },
+      { "plugin": "Agents", "min_version": "0.13.0", "reason": "tells agents from people, so that what an agent saves waits for a person" }
+    ],
+    "compatible_version": ">=1.2.47",
+    "homepage": "https://github.com/carmelosantana/kanboard-quartermaster",
+    "download": "https://github.com/carmelosantana/kanboard-quartermaster/releases/download/v0.1.0/Quartermaster-0.1.0.zip",
+    "sha256": "4b8c8a03d9dd77f365e0b359db1817ed11f13298a60f7206c38e24afcc0fb4f3"
   }
 ]
