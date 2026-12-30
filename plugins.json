@@ -879,7 +879,7 @@
     "category": "Integrations",
     "author": "Carmelo Santana",
     "description": "Accept website forms and Resend email submissions as Kanboard tasks. Project managers can prepare drafts, configure Resend intakes, and confirm activation over MCP or JSON-RPC.",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-packet",
     "recommends": [
@@ -887,9 +887,9 @@
       { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents prepare website drafts and configure Resend intakes." }
     ],
     "added": "2026-12-07",
-    "last_updated": "2026-12-22",
-    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.4.0/Packet-1.4.0.zip",
-    "sha256": "a2bc17e1f957b0681c830aeb43b2809cfdfef38bbd2a95c7b539df42bca0171c",
+    "last_updated": "2026-12-30",
+    "download": "https://github.com/carmelosantana/kanboard-packet/releases/download/v1.5.0/Packet-1.5.0.zip",
+    "sha256": "e96c408f14923dc878b0e84fe420ebf91607977747c44d185f1f61b69e63ad81",
     "screenshots": ["assets/packet/1.webp", "assets/packet/1-dark.webp"]
   },
   {
