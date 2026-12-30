@@ -1223,24 +1223,26 @@
     "name": "Lookout",
     "category": "Administration",
     "author": "Carmelo Santana",
-    "description": "Uptime for your sites and scheduled jobs, inside each project. Paste addresses or let it pick up the ones Footfall knows. An outage opens a task, mails the managers or calls a webhook, with incidents, history, an API and MCP tools.",
-    "version": "1.0.0",
+    "description": "Uptime for your sites and scheduled jobs, inside each project. Paste addresses or let it pick up the ones Footfall knows. An outage opens a task, mails the managers or calls a webhook. Give visitors a public uptime page on your own domain, with issues, planned work and problem reports. With an API and MCP tools.",
+    "version": "1.1.0",
     "added": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-30",
     "requires": [
       { "plugin": "Harbor", "min_version": "2.10.0", "reason": "The dash kit draws the charts and the page." },
       { "plugin": "Foreman", "min_version": "1.2.1", "reason": "Runs the checks every minute." }
     ],
     "recommends": [
+      { "plugin": "Porch", "min_version": "0.1.0", "reason": "Shows visitors an uptime page, on your own domain too." },
+      { "plugin": "Packet", "min_version": "1.5.0", "reason": "Takes the problems visitors report on that page." },
       { "plugin": "Footfall", "min_version": "1.1.0", "reason": "Its sites are watched without being typed again." },
       { "plugin": "Vault", "min_version": "2.0.0", "reason": "Keeps the webhook address and request headers." },
-      { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Lets agents add sites and follow incidents." }
+      { "plugin": "McpServer", "min_version": "0.8.0", "reason": "Lets agents add sites, follow incidents and write to visitors. Older versions hide these tools." }
     ],
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-lookout",
-    "download": "https://github.com/carmelosantana/kanboard-lookout/releases/download/v1.0.0/Lookout-1.0.0.zip",
-    "sha256": "6bd864d98ceccda288bf0de118273c7db6b71d0af8ea94205d04c48c44d9cd43",
-    "screenshots": ["assets/lookout/1.webp", "assets/lookout/1-dark.webp", "assets/lookout/2.webp"]
+    "download": "https://github.com/carmelosantana/kanboard-lookout/releases/download/v1.1.0/Lookout-1.1.0.zip",
+    "sha256": "4af7cb4e10b17b2e824d8fe760bbccb1606ddbd6ec0b400551f41d935adf8eda",
+    "screenshots": ["assets/lookout/1.webp", "assets/lookout/1-dark.webp", "assets/lookout/2.webp", "assets/lookout/3.webp", "assets/lookout/4.webp"]
   },
   {
     "title": "Lull",
@@ -1314,5 +1316,29 @@
     "homepage": "https://github.com/carmelosantana/kanboard-loft",
     "download": "https://github.com/carmelosantana/kanboard-loft/releases/download/v0.1.0/Loft-0.1.0.zip",
     "sha256": "e7c04b92c2cf028184a6bffe8e09b7228e98f07e53058e0929feacbec5581f37"
+  },
+  {
+    "title": "Porch",
+    "name": "Porch",
+    "category": "Collaboration",
+    "author": "Carmelo Santana",
+    "description": "Public pages for your projects, on your own domain. Visitors need no login and get no cookie. Other plugins decide what is on a page: Lookout brings uptime, and Footfall counts the visits.",
+    "version": "0.1.0",
+    "added": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "requires": [
+      { "plugin": "Harbor", "min_version": "2.10.0", "reason": "Its settings kit draws the manager's pages." }
+    ],
+    "recommends": [
+      { "plugin": "Lookout", "min_version": "1.1.0", "reason": "Publishes uptime pages." },
+      { "plugin": "Footfall", "min_version": "1.2.0", "reason": "Counts visits to each page, without cookies." },
+      { "plugin": "Foreman", "min_version": "1.2.1", "reason": "Notices by itself when a domain is ready." },
+      { "plugin": "McpServer", "min_version": "0.8.0", "reason": "Lets agents work on public pages. Older versions hide these tools." }
+    ],
+    "compatible_version": ">=1.2.55",
+    "homepage": "https://github.com/carmelosantana/kanboard-porch",
+    "download": "https://github.com/carmelosantana/kanboard-porch/releases/download/v0.1.0/Porch-0.1.0.zip",
+    "sha256": "6bc91abcf1ea3e808bce0148b2b63b93200544a1b1708f46eb1496337f4ce3e2",
+    "screenshots": ["assets/porch/1.webp", "assets/porch/1-dark.webp"]
   }
 ]
