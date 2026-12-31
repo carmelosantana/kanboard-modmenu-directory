@@ -1348,9 +1348,9 @@
     "category": "AI",
     "author": "Carmelo Santana",
     "description": "Keeps agent skills on your Kanboard, with versions, releases and consent, and keeps every computer in step with them.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "added": "2026-12-30",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.6.0", "reason": "launcher entry and the suite's colours" },
       { "plugin": "Foreman", "min_version": "1.0.0", "reason": "looks for new commits in GitHub sources every hour" },
@@ -1359,7 +1359,7 @@
     ],
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-quartermaster",
-    "download": "https://github.com/carmelosantana/kanboard-quartermaster/releases/download/v0.1.0/Quartermaster-0.1.0.zip",
-    "sha256": "4b8c8a03d9dd77f365e0b359db1817ed11f13298a60f7206c38e24afcc0fb4f3"
+    "download": "https://github.com/carmelosantana/kanboard-quartermaster/releases/download/v0.1.1/Quartermaster-0.1.1.zip",
+    "sha256": "67c0aafe8d7a96c4676bfda529535be0392fbbf8cc462c0d6be64e3f7cb9d71c"
   }
 ]
