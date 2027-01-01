@@ -1173,16 +1173,16 @@
     "category": "Administration",
     "author": "Carmelo Santana",
     "description": "Host your own plugin repository for ModMenu: public, team, client and paid collections with stable and dev channels. Email sign-in, revocable site tokens, site limits and grants decide who installs what. Payments are optional; a private team beta needs no merchant account.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "added": "2026-12-20",
-    "last_updated": "2026-12-20",
+    "last_updated": "2027-01-01",
     "recommends": [
       { "plugin": "McpServer", "min_version": "0.7.0", "reason": "Optional operator tools" }
     ],
     "compatible_version": ">=1.2.49",
     "homepage": "https://github.com/carmelosantana/kanboard-modmenu-registry",
-    "download": "https://github.com/carmelosantana/kanboard-modmenu-registry/releases/download/v0.1.0/ModMenuRegistry-0.1.0.zip",
-    "sha256": "b7aae699500bcac4c9ada5f2dabfacb01f3bb38e368753c55f219268b8b73698"
+    "download": "https://github.com/carmelosantana/kanboard-modmenu-registry/releases/download/v0.1.1/ModMenuRegistry-0.1.1.zip",
+    "sha256": "a1db3cae925c3f7b6d0f2038c1d568379cc8c8fed9dc150084633b725643d2aa"
   },
   {
     "title": "Pip",
