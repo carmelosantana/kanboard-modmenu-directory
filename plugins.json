@@ -1133,9 +1133,9 @@
     "category": "Reporting",
     "author": "Carmelo Santana",
     "description": "Cookieless website and app analytics for each project, or all your sites on one page: what changed, sources, goals and funnels. Works with Umami trackers and clients. Heatmaps and consent-only session replay are optional. Stores no IP address or cookie.",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "added": "2026-12-19",
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-01",
     "requires": [
       { "plugin": "Harbor", "min_version": "2.10.0", "reason": "dash kit for the analytics pages, and the settings layout" }
     ],
@@ -1145,8 +1145,8 @@
     ],
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-footfall",
-    "download": "https://github.com/carmelosantana/kanboard-footfall/releases/download/v1.2.1/Footfall-1.2.1.zip",
-    "sha256": "5e3c0aec9643d88e8165f1a0eaece34fb1789c881de58593899f23dfcd7626b7",
+    "download": "https://github.com/carmelosantana/kanboard-footfall/releases/download/v1.2.2/Footfall-1.2.2.zip",
+    "sha256": "eed859183253424401a07578076c88a787b4aa6a7b51522c955522072d60c13c",
     "screenshots": ["assets/footfall/1.webp", "assets/footfall/1-dark.webp"]
   },
   {
