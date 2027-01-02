@@ -1155,16 +1155,16 @@
     "category": "Collaboration",
     "author": "Carmelo Santana",
     "description": "Privacy mode for screen-sharing: masks names, contacts and chosen words, and hides projects you pick, for you only. Switch it from the user menu; pick blocks, ascii, first letter, blur or pixelate.",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "added": "2026-12-20",
-    "last_updated": "2026-12-26",
+    "last_updated": "2027-01-02",
     "recommends": [
       { "plugin": "Harbor", "min_version": "2.9.0", "reason": "Privacy on/off row in the user menu" }
     ],
     "compatible_version": ">=1.2.47",
     "homepage": "https://github.com/carmelosantana/kanboard-veil",
-    "download": "https://github.com/carmelosantana/kanboard-veil/releases/download/v1.0.2/Veil-1.0.2.zip",
-    "sha256": "6aced6ab15a76666b090b3c6eeb090a95a6284f64ac17a1cf6ed557823cf8382",
+    "download": "https://github.com/carmelosantana/kanboard-veil/releases/download/v1.0.3/Veil-1.0.3.zip",
+    "sha256": "8bc0ef3f269e86cf4b9979bf926fcb281f71ba34b24dce22012b6fa154d2629a",
     "screenshots": ["assets/veil/1.webp", "assets/veil/2.webp", "assets/veil/1-dark.webp"]
   },
   {
